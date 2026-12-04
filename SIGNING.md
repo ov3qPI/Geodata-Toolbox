@@ -13,9 +13,9 @@ This document records the project-specific signing configuration under `CODING_S
 | GitHub Actions environment | `release` (main only) |
 | Private key environment secret | `ANDROID_SIGNING_KEY_PEM` (raw PEM) |
 | Certificate environment secret | `ANDROID_SIGNING_CERT_PEM` (raw PEM) |
-| Expected certificate SHA-256 fingerprint | PENDING — owner must supply actual fingerprint before signing is enabled |
+| Expected certificate SHA-256 fingerprint | `3B:29:43:40:46:F8:AB:CE:42:D6:4A:1E:13:BD:81:29:D1:B0:D2:EB:79:21:48:19:FC:62:B7:75:7C:F5:54:89` |
 
-The owner selected passwordless signing for both local builds and releases. No keystore, alias or password is required. The configured paths and secret names are established; their actual contents, provisioning and matching identity have not been independently verified. The expected fingerprint must be recorded here from the owner's existing public certificate, never generated from whichever key happens to be supplied to a build. Normalize it to 64 hexadecimal digits for comparisons. Retrieve it locally with:
+The owner selected passwordless signing for both local builds and releases. No keystore, alias or password is required. The configured paths and secret names are established; their actual contents, provisioning and matching identity have not been independently verified. The expected fingerprint above was supplied by the owner from the existing public certificate; never derive the expected fingerprint from whichever key happens to be supplied to a build. Normalize it to 64 hexadecimal digits for comparisons. Retrieve it locally with:
 
 ```sh
 openssl x509 -in /storage/emulated/0/Documents/pem/Geodata-Toolbox.cert.pem -noout -fingerprint -sha256
