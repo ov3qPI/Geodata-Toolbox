@@ -1,6 +1,6 @@
 # Repository instructions
 
-Before designing or changing code, read `SPECIFICATION.txt`, `CODING_STANDARDS.txt` and `DEVELOPMENT_WORKFLOW.md` in full, and inspect the relevant existing source and tests. These documents are normative; the workflow adds only project-specific development and release rules. Report conflicts or blockers instead of silently relaxing requirements.
+Before designing or changing code, read `SPECIFICATION.txt`, `CODING_STANDARDS.txt`, `DEVELOPMENT_WORKFLOW.md` and `SIGNING.md` in full, and inspect the relevant existing source and tests. These documents are normative; the workflow and signing documents add only project-specific development, release and signing rules. Report conflicts or blockers instead of silently relaxing requirements.
 
 Use `DEVELOPMENT_PLAN.md` for implementation sequencing and `REQUIREMENTS.tsv` for traceability. For each task, identify affected requirements, implement the requested increment, run relevant tests, and record actual verification evidence and remaining gaps. Do not mark unverified requirements as verified or alter normative documents without authorization.
 
