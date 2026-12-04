@@ -1,0 +1,390 @@
+id	source_line	requirement	status	evidence
+GDT-001	1	Android export sharing shall allow generated files to be shared directly with other Android applications without requiring a separate user-initiated save.	unimplemented	
+GDT-002	2	Android file association shall allow supported geodata files and NetCDF (.nc) files to be opened in Geodata Toolbox through the Android system file handler.	unimplemented	
+GDT-003	3	Android file picker integration shall support accessible files and directories on internal storage, removable SD cards, and USB storage through Android's native file picker.	unimplemented	
+GDT-004	4	Android share integration shall accept supported input files through the Android share menu and make them available to the workbench.	unimplemented	
+GDT-005	5	Antipodal polygon generator shall construct a circular polygon from two input coordinates defining opposite vertices of that polygon, irrespective of their separation on Earth, using the midpoint of their shortest WGS84 geodesic as the center and half their geodesic separation as the circumradius.	unimplemented	
+GDT-006	6	Antipodal polygon output shall be exportable as a new file or appended to a designated existing compatible file.	unimplemented	
+GDT-007	7	Antipodal polygon vertex count shall be selectable from 64, 128, 256, and 360 vertices.	unimplemented	
+GDT-008	8	Application connectivity shall be entirely offline for all tools and data processing.	unimplemented	
+GDT-009	9	Application data sources shall exclude bundled or online basemaps, imagery, terrain data, and other terrestrial reference datasets, except for user-supplied NetCDF data inspected within the dedicated NetCDF tool and bundled offline coordinate reference system transformation resources.	unimplemented	
+GDT-010	10	Application license shall be CC0.	unimplemented	
+GDT-011	11	Application name shall be Geodata Toolbox.	unimplemented	
+GDT-012	12	Application platform shall be native Android.	unimplemented	
+GDT-013	13	Application scope shall prioritize quick, discrete geodata operations over persistent GIS workstation functionality.	unimplemented	
+GDT-014	14	Application session persistence shall retain user preferences and up to three application-wide resumable export checkpoints but shall not retain the workbench, tool histories, or unrelated temporary session data after application closure.	unimplemented	
+GDT-015	15	Application workspace persistence shall not support saving or reopening complete workspaces.	unimplemented	
+GDT-016	16	Attribute editor attribute operations shall support adding, renaming, deleting, and modifying attributes across any number of selected features from one or more files.	unimplemented	
+GDT-017	17	Attribute editor attribute presence shall be visible for each feature through the distinction between nonexistent and populated cells.	unimplemented	
+GDT-018	18	Attribute editor bulk assignment shall support applying a value to all selected features or only to selected features already possessing the attribute.	unimplemented	
+GDT-019	19	Attribute editor bulk change preview shall show affected cell counts and before-and-after values before applying bulk changes.	unimplemented	
+GDT-020	20	Attribute editor cell selection shall support individual cells but not arbitrary cell ranges.	unimplemented	
+GDT-021	21	Attribute editor cell states shall distinguish populated values, empty strings, explicit nulls, and nonexistent attributes.	unimplemented	
+GDT-022	22	Attribute editor clipboard support shall allow copying and pasting the tabular values of entire feature rows and attribute columns and exchanging tabular data with external spreadsheet applications.	unimplemented	
+GDT-023	23	Attribute editor column creation shall add a column to the editing interface without creating an attribute on any feature until the corresponding cell is populated.	unimplemented	
+GDT-024	24	Attribute editor column data types shall not be prescribed or enforced, allowing values of different types in the same attribute column.	unimplemented	
+GDT-025	25	Attribute editor column selection shall support selection of entire attribute columns for bulk operations.	unimplemented	
+GDT-026	26	Attribute editor column visibility and order shall be user-adjustable without altering the exported attributes or their values.	unimplemented	
+GDT-027	27	Attribute editor derived properties shall include applicable area, perimeter, length, and distinct vertex count as read-only application-computed values that are recalculated when the geometry changes.	unimplemented	
+GDT-028	28	Attribute editor editable intrinsic properties shall include applicable coordinates, styling, names, and other writable properties of features.	unimplemented	
+GDT-029	29	Attribute editor execution model shall use a single cumulative editing session rather than a batch of independent calculation requests.	unimplemented	
+GDT-030	30	Attribute editor existing value types shall be preserved unless the corresponding values are edited.	unimplemented	
+GDT-031	31	Attribute editor export shall commit edited features only through explicit export within the active attribute editor, with cutting, copying, and combining features handled by the separate file assembly tools.	unimplemented	
+GDT-032	32	Attribute editor find-and-replace shall support literal and regular-expression matching within selected features or attributes.	unimplemented	
+GDT-033	33	Attribute editor folder and group organization shall expose an editable folder or group path property for renaming and reassigning features within hierarchical formats.	unimplemented	
+GDT-034	34	Attribute editor layout shall be a sparse, horizontally and vertically scrollable spreadsheet with one feature per row and one attribute or property per column.	unimplemented	
+GDT-035	35	Attribute editor new value types shall be inferred from user input, with an explicit per-value type override available when needed to preserve values such as numeric-looking text.	unimplemented	
+GDT-036	36	Attribute editor row selection shall support selection of entire feature rows for bulk operations.	unimplemented	
+GDT-037	37	Attribute editor shall edit selected vector features collectively and independently of the files containing them.	unimplemented	
+GDT-038	38	Attribute editor sorting shall support sorting features by column values, sorting attribute columns by name or row values, and sorting features by their identifying names or properties.	unimplemented	
+GDT-039	39	Attribute preservation shall retain original names, descriptions, data types, metadata, and other supported attributes during conversion, splitting, combining, and export wherever the destination format permits them.	unimplemented	
+GDT-040	40	Batch calculation cancellation shall retain all successfully completed requests and their results for inspection, preview, and export when a calculation batch is cancelled.	unimplemented	
+GDT-041	41	Batch calculation execution shall commence on explicit user instruction after requests have been configured.	unimplemented	
+GDT-042	42	Batch calculation failure handling shall continue executing remaining independent requests when one request fails and shall report successes, failures, and warnings.	unimplemented	
+GDT-043	43	Batch calculation grouping shall support individual processing of selected features and collective processing of explicitly grouped features wherever the operation is meaningful.	unimplemented	
+GDT-044	44	Batch calculation input snapshot shall be shared across requests so that every request operates on the original input data regardless of execution order.	unimplemented	
+GDT-045	45	Batch calculation repeat export shall allow the same computed results to be exported multiple times in different supported formats without recalculating them during the active tool session.	unimplemented	
+GDT-046	46	Batch calculation request configuration shall begin with one request and permit additional independent requests to be added before execution.	unimplemented	
+GDT-047	47	Batch calculation request management shall support editing, removing, and duplicating individual requests before execution.	unimplemented	
+GDT-048	48	Batch calculation request parameters shall be independently configurable for each request, including input features, grouping, and applicable numerical settings.	unimplemented	
+GDT-049	49	Batch calculation request revision shall allow a request to be edited and rerun after execution without recalculating unaffected requests.	unimplemented	
+GDT-050	50	Batch calculation requests shall be independent operations within a single request-based tool and shall not consume the generated output of other requests before that output has been exported and made available as a new input.	unimplemented	
+GDT-051	51	Batch calculation result exclusion during replacement export shall leave the corresponding source feature unchanged unless another included result replaces that feature.	unimplemented	
+GDT-052	52	Batch calculation result exclusion shall allow individual successful results to be omitted from export without rerunning the calculation batch.	unimplemented	
+GDT-053	53	Batch calculation result invalidation shall prevent export of an outdated result after its request has been edited.	unimplemented	
+GDT-054	54	Batch calculation result preview shall allow successful results to be reviewed independently of failed requests before export.	unimplemented	
+GDT-055	55	Batch calculation resumption shall allow a cancelled batch to execute only unfinished requests without recalculating completed requests within the active tool station.	unimplemented	
+GDT-056	56	Batch existing-file destination selection shall require the user to designate a compatible target file when an output has multiple possible source files or no source file.	unimplemented	
+GDT-057	57	Batch existing-file export partial success shall permit successful atomic replacements of some destination files even when other destination files cannot be updated, and shall report successes and failures separately.	unimplemented	
+GDT-058	58	Batch existing-file export retry tracking shall distinguish committed updates from pending updates so that retrying failed file updates does not repeat already successful replacements.	unimplemented	
+GDT-059	59	Batch existing-file export shall append generated features or replace modified source features in the appropriate existing files according to the operation being performed.	unimplemented	
+GDT-060	60	Batch export mode shall be selected at batch level as either updating existing files or creating a new file, without mixing these modes within a single export.	unimplemented	
+GDT-061	61	Batch new-file export shall consolidate accepted feature results into one new file in the selected supported format without modifying source files.	unimplemented	
+GDT-062	62	Batch overlapping replacement requests shall independently process the same original feature and shall replace that original feature with all included successful replacement results when updating its source file.	unimplemented	
+GDT-063	63	Batch result attributes shall not automatically inherit application-computed source-specific derived properties that would misrepresent generated geometry, but shall preserve user-defined attributes according to the applicable inheritance rules without interpreting their names or values as derived properties.	unimplemented	
+GDT-064	64	Batch result deduplication shall not automatically remove geometrically or otherwise identical results produced by independent requests.	unimplemented	
+GDT-065	65	Batch result default names shall incorporate the source feature name where applicable, the generating operation, and a short random suffix, and shall remain editable and undergo collision checks at export.	unimplemented	
+GDT-066	66	Batch result naming shall allow each generated result to be renamed directly in its preview before export without providing advanced attribute editing within the preview.	unimplemented	
+GDT-067	67	Batch result provenance shall identify the originating source feature or features without automatically recording the operation name or calculation parameters as feature metadata.	unimplemented	
+GDT-068	68	Batch result shared attributes shall inherit user-defined attributes whose names, types, and values are identical across all contributing source features, without copying application-computed source-specific derived properties.	unimplemented	
+GDT-069	69	Chebyshev calculation grouping shall support one result per selected polygon and collective calculation over the union of selected polygons when requested.	unimplemented	
+GDT-070	70	Chebyshev center locator shall calculate the center of the largest geodesic circle contained entirely within a selected polygon while respecting concavities and interior holes.	unimplemented	
+GDT-071	71	Chebyshev center output shall be available for inspection and export as a point feature to a new file or an existing compatible file.	unimplemented	
+GDT-072	72	Chebyshev circle generator shall construct a polygonal representation of the largest geodesic circle contained entirely within a selected polygon while respecting concavities and interior holes.	unimplemented	
+GDT-073	73	Chebyshev circle output shall be exportable as a polygon feature to a new file or an existing compatible file.	unimplemented	
+GDT-074	74	Circle approximation vertex count shall use 128 distinct vertices for generated circular polygons, except where a dedicated polygon generator provides a user-selectable vertex count.	unimplemented	
+GDT-075	75	Clipboard result copying shall make displayed numerical results and coordinates copyable by long-pressing their displayed values.	unimplemented	
+GDT-076	76	Combine tool cut failure handling shall retain any source features whose removal cannot be committed by atomic replacement and shall report destination exports and unsuccessful source removals separately to prevent silent data loss.	unimplemented	
+GDT-077	77	Combine tool shall assemble selected constituent features from one or more supported input files into a new or existing compatible file regardless of their original supported formats.	unimplemented	
+GDT-078	78	Combine tool source-file retention shall leave source files in place even when cutting features removes all their contents.	unimplemented	
+GDT-079	79	Combine tool transfer modes shall support copying selected features without changing their source files and cutting selected features by removing them from their source files after successful destination export.	unimplemented	
+GDT-080	80	Conversion tool batch processing shall support conversion of multiple selected files within a single operation.	unimplemented	
+GDT-081	81	Conversion tool failure handling shall continue processing remaining files when one file fails and shall present a summary of successful conversions, failed conversions, and warnings.	unimplemented	
+GDT-082	82	Conversion tool folder hierarchy preservation shall retain original folder and group structures wherever the destination format supports them and warn before conversion when they cannot be preserved.	unimplemented	
+GDT-083	83	Conversion tool format coverage shall support conversion in both directions between every pair of supported vector formats, subject to the representational limitations of the destination format.	unimplemented	
+GDT-084	84	Conversion tool GeoLibre compatibility shall preserve geographic features, attributes, and GeoLibre-specific project settings wherever the destination format can represent them.	unimplemented	
+GDT-085	85	Conversion tool GPX preservation shall retain supported timestamps, elevation values, track segments, routes, waypoints, and waypoint attributes wherever the destination format supports them.	unimplemented	
+GDT-086	86	Conversion tool loss preview shall identify anticipated unsupported attributes, metadata, styling, geometry changes, coordinate reference system transformations, and other destination-format limitations before conversion begins, except that coordinate range normalization required by the destination format shall be reported in Alerts without separate loss approval.	unimplemented	
+GDT-087	87	Conversion tool lossy operation approval shall require explicit user acceptance of anticipated data losses before conversion proceeds, except for coordinate range normalization required by the destination format, which shall be reported in Alerts.	unimplemented	
+GDT-088	88	Conversion tool shapefile packaging shall support importing and exporting the required shapefile companion files, including .shp, .shx, .dbf, and applicable .prj files, as a ZIP archive.	unimplemented	
+GDT-089	89	Conversion tool supported vector formats shall include KML, KMZ, GeoJSON, GeoLibre project JSON (.geolibre.json), ESRI Shapefile, and GPX.	unimplemented	
+GDT-090	90	Convex hull generator shall construct a convex hull from any supported combination of selected point, line, and polygon features.	unimplemented	
+GDT-091	91	Convex hull grouping shall support generating a separate hull for each selected feature or one hull encompassing an explicitly selected group of features.	unimplemented	
+GDT-092	92	Convex hull output shall be previewable and exportable to a new file or an existing compatible file.	unimplemented	
+GDT-093	93	Coordinate conversion tool shall convert individual coordinate values between decimal degrees, degrees-minutes-seconds (DMS), Universal Transverse Mercator (UTM), and Military Grid Reference System (MGRS) notation without requiring a geodata file.	unimplemented	
+GDT-094	94	Coordinate display formats shall include decimal degrees, DMS, UTM, and MGRS independently of the source file's coordinate reference system.	unimplemented	
+GDT-095	95	Coordinate duplicate identity shall use exact numerical equality of original coordinate values, including Z and M where present, rather than geographic equivalence after normalization or proximity tolerances.	unimplemented	
+GDT-096	96	Coordinate entry formats shall include decimal degrees, DMS, UTM, and MGRS independently of the destination file's coordinate reference system.	unimplemented	
+GDT-097	97	Coordinate export normalization alerts shall report destination-required coordinate normalization in Alerts without changing original source coordinates or requiring separate approval solely for normalization.	unimplemented	
+GDT-098	98	Coordinate export normalization shall preserve original latitude and longitude values in geographic-coordinate exports unless the destination format requires normalization to its permitted coordinate ranges.	unimplemented	
+GDT-099	99	Coordinate export precision shall preserve the full available numerical precision of coordinates subject to destination format limitations and shall not offer optional coordinate precision reduction.	unimplemented	
+GDT-100	100	Coordinate geographic equivalence shall preserve numerically different coordinate values as distinct inputs and vertex identities even when their normalized positions coincide and their calculated geographic separation is zero.	unimplemented	
+GDT-101	101	Coordinate import ambiguity handling shall require user confirmation of ambiguous coordinate interpretations or reject the ambiguous input without guessing silently.	unimplemented	
+GDT-102	102	Coordinate import attribute preservation shall retain additional tabular columns as feature attributes, using column headers as attribute names and generic column names when headers are absent.	unimplemented	
+GDT-103	103	Coordinate import column preview shall allow users to review and rename detected columns before importing tabular coordinates.	unimplemented	
+GDT-104	104	Coordinate import format detection shall automatically recognize coordinate notation, delimiter, and coordinate column order where unambiguous.	unimplemented	
+GDT-105	105	Coordinate import sources shall include manually entered coordinates, pasted coordinate lists, existing point features, and recognizable coordinates in TXT, CSV, and TSV files where the receiving tool accepts coordinate collections.	unimplemented	
+GDT-106	106	Coordinate internal normalization shall use normalized geographic equivalents for rendering and geometric calculations without modifying the original coordinate values presented in the editing interface or retained in the source data.	unimplemented	
+GDT-107	107	Coordinate latitude normalization shall reflect finite latitudes outside the range of −90° to +90° across the poles and adjust longitude by 180° for each pole crossing when deriving the normalized geographic position.	unimplemented	
+GDT-108	108	Coordinate list conversion shall convert recognized coordinates from TXT, CSV, TSV, or pasted text into standalone geodata point features and files.	unimplemented	
+GDT-109	109	Coordinate list export shall support exporting point features as TXT, CSV, and TSV files with selectable coordinate formats and attribute columns.	unimplemented	
+GDT-110	110	Coordinate longitude normalization shall reduce finite longitudes outside the range of −180° to +180° to geographically equivalent longitudes when deriving the normalized geographic position.	unimplemented	
+GDT-111	111	Coordinate notation export shall support MGRS and other supported coordinate notations where the destination format can represent them without misidentifying coordinate notation as a coordinate reference system.	unimplemented	
+GDT-112	112	Coordinate numerical precision shall preserve full available coordinate precision internally and shall not change stored coordinate values when displayed values are rounded.	unimplemented	
+GDT-113	113	Coordinate reference system export shall allow a user-selected alternative coordinate reference system wherever the destination file format permits it.	unimplemented	
+GDT-114	114	Coordinate reference system import shall support transforming data from other recognized coordinate reference systems into WGS84.	unimplemented	
+GDT-115	115	Coordinate reference system inference shall propose a likely coordinate reference system when a file lacks a reliable declaration and require user confirmation of the inferred system.	unimplemented	
+GDT-116	116	Coordinate reference system offline resources shall include redistributable coordinate system definitions and datum transformation resources needed for supported offline transformations.	unimplemented	
+GDT-117	117	Coordinate reference system specification shall require the user to supply the source coordinate reference system when it cannot be inferred reliably.	unimplemented	
+GDT-118	118	Coordinate reference system transformation accuracy shall reject a requested transformation when the offline resources needed to achieve sufficient transformation accuracy are unavailable rather than silently substitute a less accurate transformation.	unimplemented	
+GDT-119	119	Coordinate source value preservation shall retain unnormalized finite user-entered latitude and longitude values in the interface and source data, including values outside conventional geographic coordinate ranges.	unimplemented	
+GDT-120	120	Coordinate vertex extraction shall support exporting the existing vertices of line and polygon features as individual point features or coordinate lists.	unimplemented	
+GDT-121	121	Cropping tool batch processing shall support applying a shared boundary to multiple selected features and configuring independent cropping requests within a batch.	unimplemented	
+GDT-122	122	Cropping tool boundary input shall accept manually entered coordinates and parameters or boundaries derived from selected existing geodata features.	unimplemented	
+GDT-123	123	Cropping tool disconnected outputs shall represent disconnected surviving portions as separate features rather than grouping them as a single multipart feature.	unimplemented	
+GDT-124	124	Cropping tool exterior mode shall not support retaining the portions of geometries outside the specified clipping boundary.	unimplemented	
+GDT-125	125	Cropping tool shall clip selected line and polygon geometries to the interior of a specified bounding box, radius around a point, or polygon boundary.	unimplemented	
+GDT-126	126	Cropping tool source metadata shall identify the original shared source feature for disconnected portions created from the same geometry.	unimplemented	
+GDT-127	127	Editing session application closure shall not rely on intercepting Android recent-app dismissal to warn about unexported changes.	unimplemented	
+GDT-128	128	Editing session exit warning shall warn about unexported modifications before the user closes the active tool station and returns to the workbench.	unimplemented	
+GDT-129	129	Editing session history lifetime shall end when the editing tool is closed, even if the application remains open.	unimplemented	
+GDT-130	130	Editing session repeat export shall allow changes to be undone, redone, and exported again while the originating tool remains open.	unimplemented	
+GDT-131	131	Editing session undo and redo shall support reversing and reinstating edits, including accepted duplicate-vertex removal, within the active editing tool.	unimplemented	
+GDT-132	132	Editing session unsaved changes shall remain temporary until explicitly exported and shall not modify stored files automatically.	unimplemented	
+GDT-133	133	Equilateral polygon generator shall construct a regular geodesic polygon from a center coordinate, circumradius, vertex count, and optional initial bearing.	unimplemented	
+GDT-134	134	Equilateral polygon orientation shall be determined by the initial center-to-vertex vector bearing.	unimplemented	
+GDT-135	135	Equilateral polygon output shall be previewable and exportable to a new file or an existing compatible file.	unimplemented	
+GDT-136	136	Equilateral polygon vertex count shall be selectable from 3 through 256 vertices inclusive.	unimplemented	
+GDT-137	137	Export checkpoint accessibility shall allow users to select a saved checkpoint without first opening its originating tool station, subject to the single-active-tool-station restriction.	unimplemented	
+GDT-138	138	Export checkpoint automatic creation shall assign an export checkpoint slot automatically when an export begins without requiring the user to enable checkpoint saving or manually select a slot.	unimplemented	
+GDT-139	139	Export checkpoint automatic removal shall delete the checkpoint data for an export when that export completes successfully.	unimplemented	
+GDT-140	140	Export checkpoint capacity shall be limited to three rotating export checkpoint slots shared across all tools in the application.	unimplemented	
+GDT-141	141	Export checkpoint deletion shall allow the user to inspect and explicitly discard any unfinished saved export checkpoint.	unimplemented	
+GDT-142	142	Export checkpoint display shall show the originating operation, all source and destination filenames, completion percentage, checkpoint storage usage, and last saved date for each occupied checkpoint slot.	unimplemented	
+GDT-143	143	Export checkpoint expiration shall impose no time-based expiration on valid unfinished checkpoints, subject to explicit deletion and displacement by subsequent exports through the rotating three-slot system.	unimplemented	
+GDT-144	144	Export checkpoint integrity validation shall verify that relevant source data have not changed since the checkpoint was created and invalidate the affected checkpoint if external source modifications are detected, accounting for any successful source updates already committed by the checkpointed export itself.	unimplemented	
+GDT-145	145	Export checkpoint overwrite approval shall warn the user and require confirmation before starting an export that would replace an unfinished checkpoint in the next rotating slot.	unimplemented	
+GDT-146	146	Export checkpoint persistence shall be the sole exception to clearing temporary tool and workbench data when the application closes or the originating tool station closes, and shall preserve only the data required to resume an unfinished export.	unimplemented	
+GDT-147	147	Export checkpoint portability shall prohibit exporting, sharing, or transferring checkpoint data between devices.	unimplemented	
+GDT-148	148	Export checkpoint recovery shall allow interrupted exports to continue from their last completed checkpoint after cancellation, application termination, or another recoverable interruption.	unimplemented	
+GDT-149	149	Export checkpoint resumption interface shall reopen the originating tool station when the user selects a saved checkpoint, specifically to resume the unfinished export without restoring unrelated workbench state or editing history.	unimplemented	
+GDT-150	150	Export checkpoint rotation shall automatically assign successive new exports to the three slots in cyclic order, so that an unfinished export checkpoint is eligible for replacement by the third subsequent export even when intervening exports complete successfully.	unimplemented	
+GDT-151	151	Export checkpoint storage shall use application-private persistent storage rather than evictable cache storage or a persistent user workspace.	unimplemented	
+GDT-152	152	Export checkpoint storage warnings shall notify the user when retained checkpoint data contribute to insufficient available storage and permit manual checkpoint deletion.	unimplemented	
+GDT-153	153	Export destination choices shall allow creating a new file or explicitly updating an existing compatible file where the tool supports updating source or target files.	unimplemented	
+GDT-154	154	Export destination retry shall retain pending edits and calculated results within the active tool station after a failed export and permit retrying the export to a different compatible destination or in a different supported output format without repeating the original calculation or edits.	unimplemented	
+GDT-155	155	Export external modification protection shall block replacement of an existing source file when external modifications made since the input was loaded are detected.	unimplemented	
+GDT-156	156	Export failed-file edit retention shall preserve uncommitted edits and results for each failed destination file within the active tool station so that failed updates can be retried without recalculation.	unimplemented	
+GDT-157	157	Export format compatibility preview shall warn about anticipated loss of unsupported feature attributes, metadata, geometry properties, styles, or folder structures before committing output files, except that destination-required coordinate range normalization shall be reported in Alerts without separate loss approval.	unimplemented	
+GDT-158	158	Export format loss approval shall require explicit user acceptance of anticipated unsupported data before writing a lossy output file, except for coordinate range normalization required by the destination format, which shall be reported in Alerts.	unimplemented	
+GDT-159	159	Export memory management shall write large outputs incrementally and release completed processing data from memory rather than requiring all output geometry to be held in RAM.	unimplemented	
+GDT-160	160	Export new-file naming shall support editable autogenerated names with collision checks before writing files to storage.	unimplemented	
+GDT-161	161	Export resource feasibility shall evaluate anticipated processing and temporary storage requirements relative to available RAM, destination storage, and application-private processing space rather than fixed output size or geographic extent limits.	unimplemented	
+GDT-162	162	Export resource warnings shall inform the user of anticipated resource shortages or workloads that exceed available device resources before the affected export begins.	unimplemented	
+GDT-163	163	Export safe overwrite approval shall require explicit user confirmation before an existing file is replaced.	unimplemented	
+GDT-164	164	Export safe overwrite capability shall prohibit updating or replacing an existing file unless the destination storage provider supports guaranteed atomic replacement of that file.	unimplemented	
+GDT-165	165	Export safe overwrite validation shall validate the completed replacement before committing it through a guaranteed atomic replacement operation that leaves the original file intact if replacement fails.	unimplemented	
+GDT-166	166	Export unsupported metadata handling shall discard unsupported metadata only after explicit user approval of the loss and shall not generate supplemental metadata files to preserve discarded metadata.	unimplemented	
+GDT-167	167	Feature geometry automatic dimensional reduction shall convert a polygon whose sole boundary has only two remaining distinct vertices into a line and a line with one remaining vertex into a point when vertex deletion leaves insufficient vertices for the original geometry type, with the automatic conversion indicated to the user and reversible through undo.	unimplemented	
+GDT-168	168	Feature geometry automatic point promotion shall convert a point into a line when a second vertex is added through the geometry editor.	unimplemented	
+GDT-169	169	Feature geometry coordinate dimensions shall preserve and support manual editing of Z values for altitude and M values for measures wherever supported by the input and output formats.	unimplemented	
+GDT-170	170	Feature geometry creation shall support creating points, lines, and polygons through manual coordinate entry.	unimplemented	
+GDT-171	171	Feature geometry duplicate-vertex repair shall optionally remove only exactly numerically identical consecutive vertices, excluding the required closing coordinate of a closed polygon ring, after displaying the duplicates, their locations, and the proposed removal and receiving user approval.	unimplemented	
+GDT-172	172	Feature geometry editing shall permit manual numeric coordinate editing and vertex deletion without direct drag-to-reposition editing on the map.	unimplemented	
+GDT-173	173	Feature geometry empty removal shall remove a geometry from the editing session when its final vertex is deleted, with the removal reversible through undo.	unimplemented	
+GDT-174	174	Feature geometry generated vertex dimensions shall leave Z and M values blank on newly generated vertices rather than interpolate them from existing vertices, while retaining the original Z and M values of existing vertices.	unimplemented	
+GDT-175	175	Feature geometry invalidity handling shall permit invalid geometries to be viewed, selected, edited, copied, and exported wherever the operation and destination format permit, and shall prevent only operations that require the unavailable geometric validity.	unimplemented	
+GDT-176	176	Feature geometry multipart editing shall allow adding or removing individual geometry components within multipart features without splitting the parent feature into separate features.	unimplemented	
+GDT-177	177	Feature geometry polygon hole editing shall allow creating and deleting complete interior polygon rings through the geometry editor.	unimplemented	
+GDT-178	178	Feature geometry repair shall not automatically repair ambiguous geometry errors or change ring orientation or ring closure except for explicitly requested editing operations and synchronized editing of a polygon ring’s Start/End vertex.	unimplemented	
+GDT-179	179	Feature geometry simplification shall not be provided as a standalone user tool for reducing vertex counts within a tolerance.	unimplemented	
+GDT-180	180	Feature geometry type conversion shall permit explicit conversion between compatible geometry types while preserving user-defined attributes and styling compatible with the resulting geometry type.	unimplemented	
+GDT-181	181	Feature geometry type conversion to lines shall preserve every polygon ring as a separate closed line component, using a multipart line feature when a polygon has interior rings.	unimplemented	
+GDT-182	182	Feature geometry type conversion to polygons shall be available only when a line has at least three distinct vertices and its first and last coordinate values match exactly, and shall never convert a closed line automatically or close an unclosed line automatically.	unimplemented	
+GDT-183	183	Feature geometry user-defined attribute preservation shall retain manually stored attributes unchanged after geometry modification, regardless of whether their names or values resemble geometric measurements, while only application-computed derived properties shall be recalculated automatically.	unimplemented	
+GDT-184	184	Feature geometry validation shall automatically identify self-intersecting polygons, unclosed rings, nonnumeric or nonfinite coordinates, invalid holes, and other invalid geometries after edits and present nonblocking warnings for manual correction, without classifying finite out-of-range latitude or longitude values as invalid solely because of their range.	unimplemented	
+GDT-185	185	Feature geometry vertex counting shall count the coincident opening and closing coordinate of a closed polygon ring as one distinct vertex.	unimplemented	
+GDT-186	186	Feature geometry vertex deletion shall support deleting multiple selected vertices together and allow deletion even if the resulting geometry is invalid, subject to automatic dimensional reduction and removal of empty geometries.	unimplemented	
+GDT-187	187	Feature geometry vertex insertion shall provide add-above and add-below controls for the highlighted vertex in the tabular editor and accept manual coordinate entry for newly inserted vertices.	unimplemented	
+GDT-188	188	Feature geometry vertex list insertion shall accept newline-separated coordinate lists in supported coordinate notations and insert valid entries above or below the highlighted vertex in their original order.	unimplemented	
+GDT-189	189	Feature geometry vertex list validation shall require clarification of ambiguous coordinate entries, skip invalid entries, and report rejected entries with reasons without rejecting the remaining valid coordinates.	unimplemented	
+GDT-190	190	Feature geometry vertex numbering shall start at 1 within each separate ring or geometry component, independently of source file syntax, and shall update automatically following vertex insertion, deletion, or reordering.	unimplemented	
+GDT-191	191	Feature geometry vertex proximity shall permit optional inspection flags for nearby nonidentical vertices without providing a user-configurable proximity tolerance or automatically merging or removing those vertices.	unimplemented	
+GDT-192	192	Feature geometry vertex reordering shall allow moving existing vertices up or down in the tabular editor without reentering coordinates and shall automatically renumber and revalidate the affected geometry.	unimplemented	
+GDT-193	193	Feature geometry vertex table closure editing shall update both the opening and closing coordinates when the Start/End vertex of an already closed polygon ring is edited, preserving exact closure.	unimplemented	
+GDT-194	194	Feature geometry vertex table shall identify a closed polygon ring’s coincident opening and closing vertex as Start/End.	unimplemented	
+GDT-195	195	Feature search attribute comparisons shall support numeric comparisons on existing numeric attribute values, such as elevation:>2000 and population:<5000.	unimplemented	
+GDT-196	196	Feature search attribute editing shall be performed through the separate attribute editor after selected matching features have been transferred to the workbench.	unimplemented	
+GDT-197	197	Feature search attribute presence shall support the has:attribute operator and its negated form, such as -has:name, for finding features without the specified attribute rather than introducing separate missing-attribute operators.	unimplemented	
+GDT-198	198	Feature search cancellation shall stop scanning while retaining results already collected.	unimplemented	
+GDT-199	199	Feature search case matching shall default to case-insensitive matching and provide case-sensitive matching as an option.	unimplemented	
+GDT-200	200	Feature search completion display shall expand matching results visually and remove completed nonmatching and failed files from the main result display.	unimplemented	
+GDT-201	201	Feature search compound conditions shall support combining feature type, name, attribute value, and geographic proximity within one query.	unimplemented	
+GDT-202	202	Feature search coordinate distance shall be the minimum distance from the query coordinate to a feature's geometry, with zero distance for a polygon containing the coordinate or touching its boundary and appropriate treatment of polygon holes.	unimplemented	
+GDT-203	203	Feature search coordinate matching shall include points within the search radius, lines passing within the search radius, and polygons containing the coordinate or intersecting the search radius.	unimplemented	
+GDT-204	204	Feature search coordinate radius shall be configurable through both a dedicated radius field and a query operator such as within:5km.	unimplemented	
+GDT-205	205	Feature search default coordinate radius shall be zero when no radius is provided, while still matching polygons containing the query coordinate.	unimplemented	
+GDT-206	206	Feature search directory recursion shall optionally include subdirectories without creating a persistent search index.	unimplemented	
+GDT-207	207	Feature search execution shall scan files only after explicit query submission.	unimplemented	
+GDT-208	208	Feature search file errors shall be flagged during scanning and accessible through a compact error icon that reveals copyable error information after failed files leave the main result display.	unimplemented	
+GDT-209	209	Feature search match classification shall distinguish containment, boundary intersection, and proximity matches where applicable.	unimplemented	
+GDT-210	210	Feature search pattern matching shall support wildcards using * and ? and regular-expression matching.	unimplemented	
+GDT-211	211	Feature search progress shall display files awaiting scanning, currently being searched, and already searched with or without results.	unimplemented	
+GDT-212	212	Feature search query syntax shall use Danbooru-style implicit conjunction, - for exclusion, ~ for alternatives, and parentheses for nested expressions instead of textual AND, OR, and NOT operators.	unimplemented	
+GDT-213	213	Feature search query validation shall display a live interpretation of the entered query and flag invalid operators or malformed nested expressions before execution without scanning files while the user types.	unimplemented	
+GDT-214	214	Feature search rerun shall allow modifying and resubmitting a query while retaining the selected directory and other search settings.	unimplemented	
+GDT-215	215	Feature search result actions shall allow viewing matching features, extracting them, and transferring selected results from multiple files to the workbench for further tools or combination into a new file.	unimplemented	
+GDT-216	216	Feature search result identification shall display the source file and matching feature for each result.	unimplemented	
+GDT-217	217	Feature search result sorting shall support distance, feature name, feature type, and source filename.	unimplemented	
+GDT-218	218	Feature search tool shall locate features by coordinates, names, descriptions, feature types, and attribute values in individual files, multiple files, or a selected directory.	unimplemented	
+GDT-219	219	Feature search unqualified terms shall match feature names, descriptions, and all attribute values by default.	unimplemented	
+GDT-220	220	Feature splitting selection shall support selecting features visually on the map and through the searchable feature hierarchy or feature search tool.	unimplemented	
+GDT-221	221	Feature splitting tool shall extract only user-selected constituent features from supported geodata files rather than automatically creating one output file for every feature.	unimplemented	
+GDT-222	222	Feature style preservation shall retain original file-defined styling wherever supported by the destination format and warn when unsupported styling would be lost.	unimplemented	
+GDT-223	223	Geodesic algorithm selection shall prefer direct WGS84 ellipsoidal algorithms wherever computationally practical and permit numerical optimization and controlled approximations only when their final results are validated against defined ellipsoidal accuracy tolerances.	unimplemented	
+GDT-224	224	Geodesic ambiguity defaults shall prefer the northernmost shortest geodesic when multiple equally short paths exist and use the prime meridian as the default for a path between the North and South Poles.	unimplemented	
+GDT-225	225	Geodesic ambiguity handling shall preserve original coordinate values and resolve mathematically ambiguous interpretations only when an operation requires a unique result, using documented deterministic defaults, nonblocking warnings when the ambiguity materially affects the result, and optional user overrides.	unimplemented	
+GDT-226	226	Geodesic calculation model shall use the WGS84 ellipsoid surface for distance, bearing, area, polygon construction, and other geometric calculations independently of displayed map projection, altitude, and measure values.	unimplemented	
+GDT-227	227	Geodesic edge interoperability shall preserve original vertices without automatic insertion of extra vertices or edge interpretation warnings solely because a destination or source format uses different edge interpolation conventions.	unimplemented	
+GDT-228	228	Geodesic edge interpretation shall interpret every line segment and polygon edge as the shortest WGS84 ellipsoidal geodesic between its consecutive vertices regardless of source format edge interpolation conventions.	unimplemented	
+GDT-229	229	Geodesic numerical representations shall permit finite-vertex representations of curved boundaries and iterative numerical solutions without substituting unverified spherical or planar geometry for final WGS84 ellipsoidal results.	unimplemented	
+GDT-230	230	Geometric generator batch execution shall permit multiple independent requests within a tool session, including requests sharing input features.	unimplemented	
+GDT-231	231	Geometric generator preview shall visually present calculated geometries before they are exported to a new file or appended to an existing compatible file.	unimplemented	
+GDT-232	232	Geometric measurement coordinate inputs shall support arbitrary user-specified coordinates for distance and bearing calculations without creating or modifying features.	unimplemented	
+GDT-233	233	Geometric measurement tool shall calculate geodesic distances, polygon areas, perimeters, and bearings without using terrestrial reference or terrain data.	unimplemented	
+GDT-234	234	Geometric tool units shall support metric and imperial units across applicable calculations and remember the user's last unit preference.	unimplemented	
+GDT-235	235	Geometry collection input selection shall expose mixed-geometry collections as expandable individual components so compatible components can be selected without altering the source collection.	unimplemented	
+GDT-236	236	Home screen initial view shall present the tool list and home-screen panes rather than open directly into a dedicated map interface.	unimplemented	
+GDT-237	237	Home screen layout shall present a self-contained scrollable workbench pane and a pannable and zoomable map pane above the grouped tool list on a normally scrollable page.	unimplemented	
+GDT-238	238	Home screen pane collapse shall allow the workbench and map panes to collapse independently to their headers.	unimplemented	
+GDT-239	239	Home screen pane expansion shall allow either the workbench pane or the map pane to expand to fill the screen and return to its ordinary home-screen state.	unimplemented	
+GDT-240	240	Home screen pane height shall be fixed when the workbench and map panes are displayed in their ordinary home-screen state.	unimplemented	
+GDT-241	241	Home screen pane preference persistence shall remember whether panes are collapsed to their headers but shall not restore a full-screen expanded pane on a subsequent application launch.	unimplemented	
+GDT-242	242	Home screen pane state restoration shall preserve exact scroll position, map center, zoom, orientation, selection, and highlighted feature when expanding or collapsing a pane.	unimplemented	
+GDT-243	243	Home screen tool accessibility shall make every tool available directly from a grouped, vertically scrollable home-screen tool list without requiring navigation through nested category menus.	unimplemented	
+GDT-244	244	Inspection tool interaction model shall use an interactive inspection session rather than a batch of independent calculation requests for viewing, searching, measuring, and inspecting NetCDF data.	unimplemented	
+GDT-245	245	Long-running operation background execution shall allow lengthy operations to continue within their active tool station while the application is minimized or the screen is locked, subject to Android execution constraints, with progress shown in an Android notification.	unimplemented	
+GDT-246	246	Long-running operation battery management shall pause lengthy calculations and exports at critically low battery levels while retaining progress for resumption when sufficient power becomes available.	unimplemented	
+GDT-247	247	Long-running operation cancellation shall allow computationally intensive operations to be stopped by the user while retaining completed batch results and eligible export checkpoints.	unimplemented	
+GDT-248	248	Long-running operation chunk adjustment notifications shall notify the user when processing chunk sizes are automatically adjusted in response to available memory.	unimplemented	
+GDT-249	249	Long-running operation manual pausing shall support manually pausing and resuming lengthy calculations and exports without losing completed progress within the active tool station or an eligible saved export checkpoint.	unimplemented	
+GDT-250	250	Long-running operation progress shall show processing progress for computationally intensive operations.	unimplemented	
+GDT-251	251	Long-running operation resource management shall bound memory usage according to available device resources, adjust processing chunk sizes and worker allocation automatically, and release no-longer-needed data during processing.	unimplemented	
+GDT-252	252	Long-running operation thermal management shall automatically throttle or temporarily pause intensive computations in response to device thermal constraints and notify the user when those measures occur.	unimplemented	
+GDT-253	253	Long-running operation wake management shall keep the active computational process awake using Android-supported mechanisms so device sleep does not unnecessarily interrupt computation while allowing background operation when the display is locked.	unimplemented	
+GDT-254	254	Long-running operation worker pool shall use automatically managed parallel computational workers within the single active tool station and dynamically adjust worker allocation and task scheduling according to available CPU, memory, and thermal resources without manual worker-count configuration.	unimplemented	
+GDT-255	255	Long-running operation worker safety shall coordinate task pausing, cancellation, and checkpointing and prevent simultaneous modifications to the same destination file.	unimplemented	
+GDT-256	256	Map AEQD center shall continuously follow the center of the rendered map viewport during panning, including when the application occupies only part of the device screen.	unimplemented	
+GDT-257	257	Map AEQD edge interaction shall allow map interaction at the outer edge of the dynamically centered ellipsoidal azimuthal equidistant projection and resolve mathematical ambiguities using documented deterministic defaults with optional user overrides where applicable.	unimplemented	
+GDT-258	258	Map AEQD maximum zoom-out shall display the full Earth, including the outer region approaching the antipode.	unimplemented	
+GDT-259	259	Map antimeridian handling shall render features crossing ±180 degrees longitude continuously without spurious globe-spanning segments.	unimplemented	
+GDT-260	260	Map automatic feature labels shall be disabled, with feature names revealed only when the corresponding geometry is highlighted.	unimplemented	
+GDT-261	261	Map background theme shall support light and dark backgrounds and follow the Android system theme by default.	unimplemented	
+GDT-262	262	Map base surface shall be blank except for user-loaded geometries and optional coordinate reference overlays, without bundled or online geographic imagery, basemaps, or terrain.	unimplemented	
+GDT-263	263	Map collapsed feature information shall display only a limited amount of information when a feature is highlighted.	unimplemented	
+GDT-264	264	Map collapsed projection shall use the last selected application-wide projection.	unimplemented	
+GDT-265	265	Map coordinate sampling shall allow long-pressing a location to inspect its geographic coordinates and other data available in the active inspection context.	unimplemented	
+GDT-266	266	Map coordinate sampling shall not depend on the presence of a feature at the sampled location.	unimplemented	
+GDT-267	267	Map default drawing order shall follow the order in which files are imported and the order of geometries within each file without prioritizing particular geometry types.	unimplemented	
+GDT-268	268	Map default feature styling shall display features lacking stored styling with a neutral theme-aware appearance without assigning that appearance to their underlying style properties.	unimplemented	
+GDT-269	269	Map default projection shall be the orthographic WGS84 globe on first launch and the last selected projection on subsequent launches.	unimplemented	
+GDT-270	270	Map drawing order persistence shall keep manually adjusted layer drawing order temporary for the current application session and reset it when the application closes.	unimplemented	
+GDT-271	271	Map expanded feature information shall provide additional information and contextual select-or-deselect controls positioned relative to the tap that highlighted the feature.	unimplemented	
+GDT-272	272	Map far-side drawing order shall render far-side geometries behind near-side geometries regardless of configured layer drawing order when globe transparency reveals far-side geometries.	unimplemented	
+GDT-273	273	Map far-side interaction shall display far-side geometries revealed by globe transparency without allowing them to be directly highlighted, inspected, or selected by tapping the map.	unimplemented	
+GDT-274	274	Map feature hit testing shall include polygon interiors as well as feature boundaries, lines, and points.	unimplemented	
+GDT-275	275	Map geodesic edge rendering shall accurately render WGS84 geodesic curvature using computationally efficient curve evaluation or adaptive subdivision without inserting vertices into the underlying feature geometry.	unimplemented	
+GDT-276	276	Map globe opacity preference shall default to 100 percent on first launch and remember the user's last setting.	unimplemented	
+GDT-277	277	Map globe opacity shall be adjustable through a transparency slider that gradually reveals far-side geometries behind near-side geometries as the globe surface becomes transparent.	unimplemented	
+GDT-278	278	Map globe rendering shall use orthographic rather than perspective rendering of the WGS84 ellipsoid.	unimplemented	
+GDT-279	279	Map graticule display shall offer optional latitude and longitude gridlines and coordinate labels, disabled by default.	unimplemented	
+GDT-280	280	Map highlight clearing shall allow tapping empty map space or the blank ceramic-colored pill displayed at the top of the map while highlighting is active.	unimplemented	
+GDT-281	281	Map highlight selection separation shall keep inspection highlighting independent from feature selection, so highlighting or clearing a highlight does not itself change tool input or export selection.	unimplemented	
+GDT-282	282	Map north indicator shall dynamically indicate geographic north and reset the orientation to north-up when tapped without altering the map center or zoom.	unimplemented	
+GDT-283	283	Map orientation rotation shall support deliberate two-finger rotation gestures without requiring panning.	unimplemented	
+GDT-284	284	Map overlapping feature highlighting shall cycle through visible and interactable overlapping geometries from topmost to bottommost in drawing order on repeated taps at the same location and highlight one feature at a time with a compact overlap-position indicator.	unimplemented	
+GDT-285	285	Map panning orientation shall be north-agnostic and continuous in both supported projections, including across the poles, without automatically reorienting the view to north-up.	unimplemented	
+GDT-286	286	Map projection options shall consist exclusively of an orthographically rendered WGS84 ellipsoidal globe and a dynamically centered azimuthal equidistant (AEQD) projection.	unimplemented	
+GDT-287	287	Map projection preference shall be shared by the workbench, expanded map, viewer, and tool previews throughout the application.	unimplemented	
+GDT-288	288	Map projection switching shall be available directly in the expanded map and preserve the geographic center and approximate ground-scale zoom when switching projections.	unimplemented	
+GDT-289	289	Map rendering detail shall dynamically adjust display-only geometry detail according to available computational resources without altering actual coordinates, geometric calculations, or exported geometries.	unimplemented	
+GDT-290	290	Map rendering performance shall prioritize a sustained 30 frames per second target and continuous correctly projected WGS84 rendering during panning, zooming, and rotation in both AEQD and orthographic modes, reducing detail only as needed and restoring it when resources permit.	unimplemented	
+GDT-291	291	Map scale indicator shall be optional and disabled by default.	unimplemented	
+GDT-292	292	Map vertex inspection shall allow tapping individual displayed vertices to inspect their coordinates and sequential vertex number within their ring or geometry component when vertex visualization is enabled.	unimplemented	
+GDT-293	293	Map vertex visualization shall provide distinct markers for exterior polygon vertices, interior-hole vertices, and line endpoints when the predefined vertex visualization override is enabled.	unimplemented	
+GDT-294	294	Map viewer layer drawing order shall be independently adjustable.	unimplemented	
+GDT-295	295	Map viewer layer styling shall use source-file-defined colors and styles where available and provide predefined independently combinable visualization override toggles rather than freeform temporary color and opacity editing controls, without changing stored feature styling.	unimplemented	
+GDT-296	296	Map viewer layer visibility shall support independently showing and hiding multiple simultaneously loaded geodata layers.	unimplemented	
+GDT-297	297	Map visualization override combination shall allow independent simultaneous activation of compatible predefined visualization toggles, including vertex display, hidden polygon fills, and increased line contrast.	unimplemented	
+GDT-298	298	Map visualization override distinction shall clearly differentiate temporary display overrides from actual stored geometry style values wherever map styling or feature style properties are presented.	unimplemented	
+GDT-299	299	Map visualization override persistence shall retain active overrides when map panes expand or collapse and reset overrides when the originating tool station or application closes.	unimplemented	
+GDT-300	300	Map visualization override reset shall provide a control that disables all temporary visualization overrides without modifying other map settings or stored feature styling.	unimplemented	
+GDT-301	301	Map visualization override toggles shall be quickly accessible and shall immediately restore the corresponding actual feature styling when disabled, subject to any other active overrides.	unimplemented	
+GDT-302	302	Map workbench collapsed-header behavior shall not automatically expand the map when a feature is tapped in the workbench.	unimplemented	
+GDT-303	303	Map workbench feature framing shall zoom to an individual feature when its entry is tapped in the workbench hierarchy.	unimplemented	
+GDT-304	304	Map workbench file framing shall zoom to the contents of a file when its file entry is tapped in the workbench hierarchy.	unimplemented	
+GDT-305	305	Map workbench group framing shall zoom to the constituent geometries of a folder or group when its entry is tapped in the workbench hierarchy.	unimplemented	
+GDT-306	306	Map workbench header framing shall zoom to the contents of the entire workbench when the workbench header is tapped, rather than require a separate persistent zoom-to-fit button.	unimplemented	
+GDT-307	307	Map workbench highlight synchronization shall highlight the corresponding feature entry and scroll it into view in the workbench hierarchy when a map geometry is highlighted.	unimplemented	
+GDT-308	308	Map workbench initial framing shall automatically fit newly loaded features.	unimplemented	
+GDT-309	309	Map workbench selection rendering shall draw selected features normally and unselected loaded features in muted gray without introducing a separate selection mode.	unimplemented	
+GDT-310	310	Map workbench selection synchronization shall keep contextual map selection controls and workbench feature selections synchronized.	unimplemented	
+GDT-311	311	NetCDF inspector contour band classification shall report the lower contour value for positive elevation bands and the shallower contour value for negative bathymetric bands, using zero as the base of bands adjacent to sea level.	unimplemented	
+GDT-312	312	NetCDF inspector contour detail shall automatically vary with zoom level, screen dimensions, and available memory allocation to avoid unsafe rendering workloads.	unimplemented	
+GDT-313	313	NetCDF inspector contour export attributes shall assign each exported contour line its numeric elevation or bathymetry value as a feature attribute.	unimplemented	
+GDT-314	314	NetCDF inspector contour export extent shall support the complete dataset, a bounding box, a radius around a specified coordinate, or an arbitrary polygon, including an existing selected polygon feature, without imposing an arbitrary area cap.	unimplemented	
+GDT-315	315	NetCDF inspector contour export intervals shall allow the user to specify exact contour intervals independently of the automatically selected interactive contour intervals.	unimplemented	
+GDT-316	316	NetCDF inspector contour export resolution shall allow user selection of processing resolution independently of interactive display detail up to the native dataset resolution, without artificial upsampling beyond the native resolution.	unimplemented	
+GDT-317	317	NetCDF inspector contour export shall support exporting generated contour lines or contour-band polygons as supported vector geodata files.	unimplemented	
+GDT-318	318	NetCDF inspector contour intervals shall be selected automatically for interactive visualization and shall adjust with zoom without a manual interval locking control.	unimplemented	
+GDT-319	319	NetCDF inspector data isolation shall treat imported raster datasets as inputs to the NetCDF inspection tool only, rather than providing general terrain or basemap data to other tools.	unimplemented	
+GDT-320	320	NetCDF inspector large contour export shall use incremental writes, bounded memory usage, and resumable checkpoints to process large requested extents safely.	unimplemented	
+GDT-321	321	NetCDF inspector metadata display shall show file metadata, dimensions, variables, geographic coverage, and spatial resolution where available.	unimplemented	
+GDT-322	322	NetCDF inspector missing data handling shall leave missing or undefined grid regions blank and shall not interpolate across missing regions during sampling, visualization, or contour export.	unimplemented	
+GDT-323	323	NetCDF inspector shall support local geospatial NetCDF (.nc) datasets containing regular latitude–longitude grids, including ETOPO-style elevation and bathymetry grids exceeding 1 GB, but shall exclude irregular or curvilinear grids and general multidimensional scientific datasets.	unimplemented	
+GDT-324	324	NetCDF inspector source access shall use bounded partial reads and zoom-dependent sampling rather than load complete large raster grids into RAM.	unimplemented	
+GDT-325	325	NetCDF inspector source-file modification shall be read-only, without editing the original grid values.	unimplemented	
+GDT-326	326	NetCDF inspector value sampling shall report the base value of the displayed elevation or bathymetry contour band toward sea level at the requested geographic location rather than the raw or interpolated grid value.	unimplemented	
+GDT-327	327	NetCDF inspector visualization shall derive vector contour lines from the source raster grid instead of using a raster image as the primary map representation.	unimplemented	
+GDT-328	328	Path segmentation attribute preservation shall retain original feature attributes on generated segments wherever supported by the output format.	unimplemented	
+GDT-329	329	Path segmentation batch processing shall segment each selected path independently and support shared settings or separately configured independent requests within a batch.	unimplemented	
+GDT-330	330	Path segmentation distance units shall support metric and imperial inputs, including kilometer and mile segment lengths.	unimplemented	
+GDT-331	331	Path segmentation fixed-length remainder shall retain a shorter final segment when the path length is not an exact multiple of the requested segment length.	unimplemented	
+GDT-332	332	Path segmentation starting endpoint shall be user-selectable to control which end of the path receives the shorter remainder segment.	unimplemented	
+GDT-333	333	Path segmentation tool shall divide selected line or path features by a specified fixed geodesic distance or into a specified number of equal-length portions.	unimplemented	
+GDT-334	334	Path segmentation vertex preservation shall retain all original intermediate vertices and insert new vertices only where segment boundaries occur.	unimplemented	
+GDT-335	335	Polygon interior definition shall use the directed boundary convention in which the interior lies to the left when traversing the polygon boundaries.	unimplemented	
+GDT-336	336	Polygon interior inversion shall provide an explicit control for exchanging a polygon’s interior and exterior by reversing its directed boundaries, with necessary component organization to represent the complementary region.	unimplemented	
+GDT-337	337	Polygon interior size shall support polygon interiors covering more than half of the WGS84 ellipsoid surface and distinguish complementary enclosed regions using directed boundary orientation.	unimplemented	
+GDT-338	338	Polygon ring closure equality shall require exact numerical equality of the original first and last coordinate values, including Z and M values and their presence where applicable.	unimplemented	
+GDT-339	339	Preview automatic framing shall initially fit all generated geometries in the active preview.	unimplemented	
+GDT-340	340	Preview excluded results shall be hidden entirely from rendering while they are excluded from export.	unimplemented	
+GDT-341	341	Preview export inclusion shall use independent controls to include or exclude individual generated features and entire calculation requests from export.	unimplemented	
+GDT-342	342	Preview geometry inspection shall allow tapping a visible geometry to highlight it and inspect its properties independently of visibility and export inclusion controls.	unimplemented	
+GDT-343	343	Preview individual framing shall allow the user to zoom to an individual generated result.	unimplemented	
+GDT-344	344	Preview result editing scope shall permit simple result renaming but leave advanced attribute modifications to the dedicated attribute editor.	unimplemented	
+GDT-345	345	Preview temporary rendering styles shall distinguish muted source geometries from high-contrast generated geometries without changing the exported feature styles.	unimplemented	
+GDT-346	346	Preview visibility controls shall allow showing or hiding individual geometries and calculation requests independently of export inclusion, with show-all and hide-all actions.	unimplemented	
+GDT-347	347	Shapefile export mixed geometries shall automatically separate incompatible geometry types into distinct compatible Shapefile datasets packaged together within one ZIP archive.	unimplemented	
+GDT-348	348	Smallest enclosing circle generator shall calculate the smallest geodesic circle enclosing any supported combination of selected points, lines, and polygons.	unimplemented	
+GDT-349	349	Smallest enclosing circle grouping shall support one enclosing circle per selected feature or one enclosing circle around an explicitly selected group of features.	unimplemented	
+GDT-350	350	Smallest enclosing circle output shall be previewable and exportable as a polygon feature to a new file or an existing compatible file.	unimplemented	
+GDT-351	351	Spatial filtering batch processing shall support applying a shared boundary to multiple selected features and configuring independent filtering requests within a batch.	unimplemented	
+GDT-352	352	Spatial filtering boundary input shall accept manually entered coordinates and parameters or a boundary derived from selected existing geodata features.	unimplemented	
+GDT-353	353	Spatial filtering exterior mode shall not support retaining features outside the specified filtering boundary.	unimplemented	
+GDT-354	354	Spatial filtering match modes shall allow retaining only features entirely contained within the specified region or any features intersecting the interior or boundary of that region.	unimplemented	
+GDT-355	355	Spatial filtering tool shall retain complete features of all supported types or a selected feature type within a specified bounding box, radius around a point, or polygon boundary without altering their geometry.	unimplemented	
+GDT-356	356	Tool export requirement shall prohibit transferring unexported modifications or generated features between tools through the workbench, requiring file export before they can be reused by another tool.	unimplemented	
+GDT-357	357	Tool input compatibility display shall leave incompatible loaded items visible but disabled, with a brief explanation of their incompatibility.	unimplemented	
+GDT-358	358	Tool input compatibility filtering shall allow compatible components of mixed-geometry collections to be selected even when other components are incompatible.	unimplemented	
+GDT-359	359	Tool input role assignment shall require explicit distinction between inputs with different roles or required cardinalities when automatic selection cannot assign them unambiguously.	unimplemented	
+GDT-360	360	Tool input selection controls shall allow selecting all, deselecting all, and inverting the compatible input selection.	unimplemented	
+GDT-361	361	Tool input selection defaults shall use a preexisting workbench selection when present and otherwise select all compatible workbench items automatically.	unimplemented	
+GDT-362	362	Tool input selection shall use the shared workbench as the common source of loaded files and selected features for every tool.	unimplemented	
+GDT-363	363	Tool preferences shall remember applicable last-used settings such as output format, segment length, projection, and polygon vertex count.	unimplemented	
+GDT-364	364	Tool session cleanup shall discard unexported changes, calculated results, and tool-specific editing history when the originating tool station closes, except for data required to resume an unfinished saved export checkpoint.	unimplemented	
+GDT-365	365	Tool station exclusivity shall permit only one active tool station application-wide and require the active station to close before another tool station opens, while allowing parallel computational workers within that station.	unimplemented	
+GDT-366	366	Tool station export scope shall restrict export configuration, execution, and retry to the originating tool station, including a station reopened specifically to resume a saved export checkpoint.	unimplemented	
+GDT-367	367	Tool workflow shall generally follow input selection, operation configuration or editing, preview, explicit export within the active tool station, and return to the workbench on station closure.	unimplemented	
+GDT-368	368	Voronoi cell attribute inheritance shall retain user-defined attributes of the originating point feature on each generated Voronoi cell, excluding application-computed source-specific derived properties.	unimplemented	
+GDT-369	369	Voronoi cell coincident attribute conflicts shall retain conflicting attribute values as arrays when multiple input point features with exactly matching original horizontal coordinate values contribute to one generated Voronoi cell.	unimplemented	
+GDT-370	370	Voronoi coincident input handling shall treat input points with exactly matching original horizontal coordinate values as a single computational point without modifying the underlying point features or treating merely geographically equivalent coordinate representations as exact duplicates.	unimplemented	
+GDT-371	371	Voronoi equivalent input handling shall preserve separate computational input identities for numerically different horizontal coordinate pairs that normalize to the same location, permitting separate cells with identical geometry rather than merging those inputs.	unimplemented	
+GDT-372	372	Voronoi field boundary default shall use the smallest enclosing circle of the input coordinates.	unimplemented	
+GDT-373	373	Voronoi field boundary radius shall support the automatically calculated smallest enclosing circle radius, an adjustable multiplier of that radius, or a custom radius that does not exclude any input point.	unimplemented	
+GDT-374	374	Voronoi field boundary shall be a circular clipping region enclosing every input point and truncating the otherwise unbounded Voronoi cells.	unimplemented	
+GDT-375	375	Voronoi field grouping shall support multiple independent requests for separate coordinate collections within the same batch.	unimplemented	
+GDT-376	376	Voronoi field output shall be previewable and exportable as polygon features to a new file or an existing compatible file.	unimplemented	
+GDT-377	377	Voronoi generator shall construct a geodesic Voronoi field from a coordinate collection that may combine existing point features, manually entered coordinates, and recognized coordinates from TXT, CSV, TSV, or pasted text.	unimplemented	
+GDT-378	378	Workbench contents shall comprise references to whole loaded files and individually loaded constituent features rather than unexported modifications or generated geometries.	unimplemented	
+GDT-379	379	Workbench duplicate reference handling shall prevent the same underlying feature from being selected more than once when both that feature and its parent file are loaded.	unimplemented	
+GDT-380	380	Workbench feature loading shall use the feature search tool to add specific matching features independently of loading their entire source files.	unimplemented	
+GDT-381	381	Workbench file loading shall use Android's native file picker to add entire supported files.	unimplemented	
+GDT-382	382	Workbench hierarchy shall present files as expandable trees of folders, groups, constituent features, and expandable mixed-geometry components where applicable.	unimplemented	
+GDT-383	383	Workbench item removal shall remove file or feature references through an explicit removal control such as × without deleting the underlying stored data.	unimplemented	
+GDT-384	384	Workbench lifetime shall be limited to the current application session, with loaded files and selected feature references discarded when the application closes.	unimplemented	
+GDT-385	385	Workbench map preview shall provide a collapsible and expandable interactive map synchronized with the loaded feature hierarchy and current selection.	unimplemented	
+GDT-386	386	Workbench operation history shall not maintain a cross-tool undo/redo ledger, selective operation reversal, or dependency tracking.	unimplemented	
+GDT-387	387	Workbench selection controls shall allow selection and deselection of loaded files and constituent features independently of whether they are visible in the collapsed map pane.	unimplemented	
+GDT-388	388	Workbench update timing shall add successfully exported new files, refresh successfully updated existing files, and invalidate stale feature references when the originating tool station closes.	unimplemented	
+GDT-389	389	Workbench whole-file selection shall include all constituent features while permitting individual features to be deselected.	unimplemented	

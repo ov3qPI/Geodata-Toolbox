@@ -1,0 +1,389 @@
+Android export sharing shall allow generated files to be shared directly with other Android applications without requiring a separate user-initiated save.
+Android file association shall allow supported geodata files and NetCDF (.nc) files to be opened in Geodata Toolbox through the Android system file handler.
+Android file picker integration shall support accessible files and directories on internal storage, removable SD cards, and USB storage through Android's native file picker.
+Android share integration shall accept supported input files through the Android share menu and make them available to the workbench.
+Antipodal polygon generator shall construct a circular polygon from two input coordinates defining opposite vertices of that polygon, irrespective of their separation on Earth, using the midpoint of their shortest WGS84 geodesic as the center and half their geodesic separation as the circumradius.
+Antipodal polygon output shall be exportable as a new file or appended to a designated existing compatible file.
+Antipodal polygon vertex count shall be selectable from 64, 128, 256, and 360 vertices.
+Application connectivity shall be entirely offline for all tools and data processing.
+Application data sources shall exclude bundled or online basemaps, imagery, terrain data, and other terrestrial reference datasets, except for user-supplied NetCDF data inspected within the dedicated NetCDF tool and bundled offline coordinate reference system transformation resources.
+Application license shall be CC0.
+Application name shall be Geodata Toolbox.
+Application platform shall be native Android.
+Application scope shall prioritize quick, discrete geodata operations over persistent GIS workstation functionality.
+Application session persistence shall retain user preferences and up to three application-wide resumable export checkpoints but shall not retain the workbench, tool histories, or unrelated temporary session data after application closure.
+Application workspace persistence shall not support saving or reopening complete workspaces.
+Attribute editor attribute operations shall support adding, renaming, deleting, and modifying attributes across any number of selected features from one or more files.
+Attribute editor attribute presence shall be visible for each feature through the distinction between nonexistent and populated cells.
+Attribute editor bulk assignment shall support applying a value to all selected features or only to selected features already possessing the attribute.
+Attribute editor bulk change preview shall show affected cell counts and before-and-after values before applying bulk changes.
+Attribute editor cell selection shall support individual cells but not arbitrary cell ranges.
+Attribute editor cell states shall distinguish populated values, empty strings, explicit nulls, and nonexistent attributes.
+Attribute editor clipboard support shall allow copying and pasting the tabular values of entire feature rows and attribute columns and exchanging tabular data with external spreadsheet applications.
+Attribute editor column creation shall add a column to the editing interface without creating an attribute on any feature until the corresponding cell is populated.
+Attribute editor column data types shall not be prescribed or enforced, allowing values of different types in the same attribute column.
+Attribute editor column selection shall support selection of entire attribute columns for bulk operations.
+Attribute editor column visibility and order shall be user-adjustable without altering the exported attributes or their values.
+Attribute editor derived properties shall include applicable area, perimeter, length, and distinct vertex count as read-only application-computed values that are recalculated when the geometry changes.
+Attribute editor editable intrinsic properties shall include applicable coordinates, styling, names, and other writable properties of features.
+Attribute editor execution model shall use a single cumulative editing session rather than a batch of independent calculation requests.
+Attribute editor existing value types shall be preserved unless the corresponding values are edited.
+Attribute editor export shall commit edited features only through explicit export within the active attribute editor, with cutting, copying, and combining features handled by the separate file assembly tools.
+Attribute editor find-and-replace shall support literal and regular-expression matching within selected features or attributes.
+Attribute editor folder and group organization shall expose an editable folder or group path property for renaming and reassigning features within hierarchical formats.
+Attribute editor layout shall be a sparse, horizontally and vertically scrollable spreadsheet with one feature per row and one attribute or property per column.
+Attribute editor new value types shall be inferred from user input, with an explicit per-value type override available when needed to preserve values such as numeric-looking text.
+Attribute editor row selection shall support selection of entire feature rows for bulk operations.
+Attribute editor shall edit selected vector features collectively and independently of the files containing them.
+Attribute editor sorting shall support sorting features by column values, sorting attribute columns by name or row values, and sorting features by their identifying names or properties.
+Attribute preservation shall retain original names, descriptions, data types, metadata, and other supported attributes during conversion, splitting, combining, and export wherever the destination format permits them.
+Batch calculation cancellation shall retain all successfully completed requests and their results for inspection, preview, and export when a calculation batch is cancelled.
+Batch calculation execution shall commence on explicit user instruction after requests have been configured.
+Batch calculation failure handling shall continue executing remaining independent requests when one request fails and shall report successes, failures, and warnings.
+Batch calculation grouping shall support individual processing of selected features and collective processing of explicitly grouped features wherever the operation is meaningful.
+Batch calculation input snapshot shall be shared across requests so that every request operates on the original input data regardless of execution order.
+Batch calculation repeat export shall allow the same computed results to be exported multiple times in different supported formats without recalculating them during the active tool session.
+Batch calculation request configuration shall begin with one request and permit additional independent requests to be added before execution.
+Batch calculation request management shall support editing, removing, and duplicating individual requests before execution.
+Batch calculation request parameters shall be independently configurable for each request, including input features, grouping, and applicable numerical settings.
+Batch calculation request revision shall allow a request to be edited and rerun after execution without recalculating unaffected requests.
+Batch calculation requests shall be independent operations within a single request-based tool and shall not consume the generated output of other requests before that output has been exported and made available as a new input.
+Batch calculation result exclusion during replacement export shall leave the corresponding source feature unchanged unless another included result replaces that feature.
+Batch calculation result exclusion shall allow individual successful results to be omitted from export without rerunning the calculation batch.
+Batch calculation result invalidation shall prevent export of an outdated result after its request has been edited.
+Batch calculation result preview shall allow successful results to be reviewed independently of failed requests before export.
+Batch calculation resumption shall allow a cancelled batch to execute only unfinished requests without recalculating completed requests within the active tool station.
+Batch existing-file destination selection shall require the user to designate a compatible target file when an output has multiple possible source files or no source file.
+Batch existing-file export partial success shall permit successful atomic replacements of some destination files even when other destination files cannot be updated, and shall report successes and failures separately.
+Batch existing-file export retry tracking shall distinguish committed updates from pending updates so that retrying failed file updates does not repeat already successful replacements.
+Batch existing-file export shall append generated features or replace modified source features in the appropriate existing files according to the operation being performed.
+Batch export mode shall be selected at batch level as either updating existing files or creating a new file, without mixing these modes within a single export.
+Batch new-file export shall consolidate accepted feature results into one new file in the selected supported format without modifying source files.
+Batch overlapping replacement requests shall independently process the same original feature and shall replace that original feature with all included successful replacement results when updating its source file.
+Batch result attributes shall not automatically inherit application-computed source-specific derived properties that would misrepresent generated geometry, but shall preserve user-defined attributes according to the applicable inheritance rules without interpreting their names or values as derived properties.
+Batch result deduplication shall not automatically remove geometrically or otherwise identical results produced by independent requests.
+Batch result default names shall incorporate the source feature name where applicable, the generating operation, and a short random suffix, and shall remain editable and undergo collision checks at export.
+Batch result naming shall allow each generated result to be renamed directly in its preview before export without providing advanced attribute editing within the preview.
+Batch result provenance shall identify the originating source feature or features without automatically recording the operation name or calculation parameters as feature metadata.
+Batch result shared attributes shall inherit user-defined attributes whose names, types, and values are identical across all contributing source features, without copying application-computed source-specific derived properties.
+Chebyshev calculation grouping shall support one result per selected polygon and collective calculation over the union of selected polygons when requested.
+Chebyshev center locator shall calculate the center of the largest geodesic circle contained entirely within a selected polygon while respecting concavities and interior holes.
+Chebyshev center output shall be available for inspection and export as a point feature to a new file or an existing compatible file.
+Chebyshev circle generator shall construct a polygonal representation of the largest geodesic circle contained entirely within a selected polygon while respecting concavities and interior holes.
+Chebyshev circle output shall be exportable as a polygon feature to a new file or an existing compatible file.
+Circle approximation vertex count shall use 128 distinct vertices for generated circular polygons, except where a dedicated polygon generator provides a user-selectable vertex count.
+Clipboard result copying shall make displayed numerical results and coordinates copyable by long-pressing their displayed values.
+Combine tool cut failure handling shall retain any source features whose removal cannot be committed by atomic replacement and shall report destination exports and unsuccessful source removals separately to prevent silent data loss.
+Combine tool shall assemble selected constituent features from one or more supported input files into a new or existing compatible file regardless of their original supported formats.
+Combine tool source-file retention shall leave source files in place even when cutting features removes all their contents.
+Combine tool transfer modes shall support copying selected features without changing their source files and cutting selected features by removing them from their source files after successful destination export.
+Conversion tool batch processing shall support conversion of multiple selected files within a single operation.
+Conversion tool failure handling shall continue processing remaining files when one file fails and shall present a summary of successful conversions, failed conversions, and warnings.
+Conversion tool folder hierarchy preservation shall retain original folder and group structures wherever the destination format supports them and warn before conversion when they cannot be preserved.
+Conversion tool format coverage shall support conversion in both directions between every pair of supported vector formats, subject to the representational limitations of the destination format.
+Conversion tool GeoLibre compatibility shall preserve geographic features, attributes, and GeoLibre-specific project settings wherever the destination format can represent them.
+Conversion tool GPX preservation shall retain supported timestamps, elevation values, track segments, routes, waypoints, and waypoint attributes wherever the destination format supports them.
+Conversion tool loss preview shall identify anticipated unsupported attributes, metadata, styling, geometry changes, coordinate reference system transformations, and other destination-format limitations before conversion begins, except that coordinate range normalization required by the destination format shall be reported in Alerts without separate loss approval.
+Conversion tool lossy operation approval shall require explicit user acceptance of anticipated data losses before conversion proceeds, except for coordinate range normalization required by the destination format, which shall be reported in Alerts.
+Conversion tool shapefile packaging shall support importing and exporting the required shapefile companion files, including .shp, .shx, .dbf, and applicable .prj files, as a ZIP archive.
+Conversion tool supported vector formats shall include KML, KMZ, GeoJSON, GeoLibre project JSON (.geolibre.json), ESRI Shapefile, and GPX.
+Convex hull generator shall construct a convex hull from any supported combination of selected point, line, and polygon features.
+Convex hull grouping shall support generating a separate hull for each selected feature or one hull encompassing an explicitly selected group of features.
+Convex hull output shall be previewable and exportable to a new file or an existing compatible file.
+Coordinate conversion tool shall convert individual coordinate values between decimal degrees, degrees-minutes-seconds (DMS), Universal Transverse Mercator (UTM), and Military Grid Reference System (MGRS) notation without requiring a geodata file.
+Coordinate display formats shall include decimal degrees, DMS, UTM, and MGRS independently of the source file's coordinate reference system.
+Coordinate duplicate identity shall use exact numerical equality of original coordinate values, including Z and M where present, rather than geographic equivalence after normalization or proximity tolerances.
+Coordinate entry formats shall include decimal degrees, DMS, UTM, and MGRS independently of the destination file's coordinate reference system.
+Coordinate export normalization alerts shall report destination-required coordinate normalization in Alerts without changing original source coordinates or requiring separate approval solely for normalization.
+Coordinate export normalization shall preserve original latitude and longitude values in geographic-coordinate exports unless the destination format requires normalization to its permitted coordinate ranges.
+Coordinate export precision shall preserve the full available numerical precision of coordinates subject to destination format limitations and shall not offer optional coordinate precision reduction.
+Coordinate geographic equivalence shall preserve numerically different coordinate values as distinct inputs and vertex identities even when their normalized positions coincide and their calculated geographic separation is zero.
+Coordinate import ambiguity handling shall require user confirmation of ambiguous coordinate interpretations or reject the ambiguous input without guessing silently.
+Coordinate import attribute preservation shall retain additional tabular columns as feature attributes, using column headers as attribute names and generic column names when headers are absent.
+Coordinate import column preview shall allow users to review and rename detected columns before importing tabular coordinates.
+Coordinate import format detection shall automatically recognize coordinate notation, delimiter, and coordinate column order where unambiguous.
+Coordinate import sources shall include manually entered coordinates, pasted coordinate lists, existing point features, and recognizable coordinates in TXT, CSV, and TSV files where the receiving tool accepts coordinate collections.
+Coordinate internal normalization shall use normalized geographic equivalents for rendering and geometric calculations without modifying the original coordinate values presented in the editing interface or retained in the source data.
+Coordinate latitude normalization shall reflect finite latitudes outside the range of −90° to +90° across the poles and adjust longitude by 180° for each pole crossing when deriving the normalized geographic position.
+Coordinate list conversion shall convert recognized coordinates from TXT, CSV, TSV, or pasted text into standalone geodata point features and files.
+Coordinate list export shall support exporting point features as TXT, CSV, and TSV files with selectable coordinate formats and attribute columns.
+Coordinate longitude normalization shall reduce finite longitudes outside the range of −180° to +180° to geographically equivalent longitudes when deriving the normalized geographic position.
+Coordinate notation export shall support MGRS and other supported coordinate notations where the destination format can represent them without misidentifying coordinate notation as a coordinate reference system.
+Coordinate numerical precision shall preserve full available coordinate precision internally and shall not change stored coordinate values when displayed values are rounded.
+Coordinate reference system export shall allow a user-selected alternative coordinate reference system wherever the destination file format permits it.
+Coordinate reference system import shall support transforming data from other recognized coordinate reference systems into WGS84.
+Coordinate reference system inference shall propose a likely coordinate reference system when a file lacks a reliable declaration and require user confirmation of the inferred system.
+Coordinate reference system offline resources shall include redistributable coordinate system definitions and datum transformation resources needed for supported offline transformations.
+Coordinate reference system specification shall require the user to supply the source coordinate reference system when it cannot be inferred reliably.
+Coordinate reference system transformation accuracy shall reject a requested transformation when the offline resources needed to achieve sufficient transformation accuracy are unavailable rather than silently substitute a less accurate transformation.
+Coordinate source value preservation shall retain unnormalized finite user-entered latitude and longitude values in the interface and source data, including values outside conventional geographic coordinate ranges.
+Coordinate vertex extraction shall support exporting the existing vertices of line and polygon features as individual point features or coordinate lists.
+Cropping tool batch processing shall support applying a shared boundary to multiple selected features and configuring independent cropping requests within a batch.
+Cropping tool boundary input shall accept manually entered coordinates and parameters or boundaries derived from selected existing geodata features.
+Cropping tool disconnected outputs shall represent disconnected surviving portions as separate features rather than grouping them as a single multipart feature.
+Cropping tool exterior mode shall not support retaining the portions of geometries outside the specified clipping boundary.
+Cropping tool shall clip selected line and polygon geometries to the interior of a specified bounding box, radius around a point, or polygon boundary.
+Cropping tool source metadata shall identify the original shared source feature for disconnected portions created from the same geometry.
+Editing session application closure shall not rely on intercepting Android recent-app dismissal to warn about unexported changes.
+Editing session exit warning shall warn about unexported modifications before the user closes the active tool station and returns to the workbench.
+Editing session history lifetime shall end when the editing tool is closed, even if the application remains open.
+Editing session repeat export shall allow changes to be undone, redone, and exported again while the originating tool remains open.
+Editing session undo and redo shall support reversing and reinstating edits, including accepted duplicate-vertex removal, within the active editing tool.
+Editing session unsaved changes shall remain temporary until explicitly exported and shall not modify stored files automatically.
+Equilateral polygon generator shall construct a regular geodesic polygon from a center coordinate, circumradius, vertex count, and optional initial bearing.
+Equilateral polygon orientation shall be determined by the initial center-to-vertex vector bearing.
+Equilateral polygon output shall be previewable and exportable to a new file or an existing compatible file.
+Equilateral polygon vertex count shall be selectable from 3 through 256 vertices inclusive.
+Export checkpoint accessibility shall allow users to select a saved checkpoint without first opening its originating tool station, subject to the single-active-tool-station restriction.
+Export checkpoint automatic creation shall assign an export checkpoint slot automatically when an export begins without requiring the user to enable checkpoint saving or manually select a slot.
+Export checkpoint automatic removal shall delete the checkpoint data for an export when that export completes successfully.
+Export checkpoint capacity shall be limited to three rotating export checkpoint slots shared across all tools in the application.
+Export checkpoint deletion shall allow the user to inspect and explicitly discard any unfinished saved export checkpoint.
+Export checkpoint display shall show the originating operation, all source and destination filenames, completion percentage, checkpoint storage usage, and last saved date for each occupied checkpoint slot.
+Export checkpoint expiration shall impose no time-based expiration on valid unfinished checkpoints, subject to explicit deletion and displacement by subsequent exports through the rotating three-slot system.
+Export checkpoint integrity validation shall verify that relevant source data have not changed since the checkpoint was created and invalidate the affected checkpoint if external source modifications are detected, accounting for any successful source updates already committed by the checkpointed export itself.
+Export checkpoint overwrite approval shall warn the user and require confirmation before starting an export that would replace an unfinished checkpoint in the next rotating slot.
+Export checkpoint persistence shall be the sole exception to clearing temporary tool and workbench data when the application closes or the originating tool station closes, and shall preserve only the data required to resume an unfinished export.
+Export checkpoint portability shall prohibit exporting, sharing, or transferring checkpoint data between devices.
+Export checkpoint recovery shall allow interrupted exports to continue from their last completed checkpoint after cancellation, application termination, or another recoverable interruption.
+Export checkpoint resumption interface shall reopen the originating tool station when the user selects a saved checkpoint, specifically to resume the unfinished export without restoring unrelated workbench state or editing history.
+Export checkpoint rotation shall automatically assign successive new exports to the three slots in cyclic order, so that an unfinished export checkpoint is eligible for replacement by the third subsequent export even when intervening exports complete successfully.
+Export checkpoint storage shall use application-private persistent storage rather than evictable cache storage or a persistent user workspace.
+Export checkpoint storage warnings shall notify the user when retained checkpoint data contribute to insufficient available storage and permit manual checkpoint deletion.
+Export destination choices shall allow creating a new file or explicitly updating an existing compatible file where the tool supports updating source or target files.
+Export destination retry shall retain pending edits and calculated results within the active tool station after a failed export and permit retrying the export to a different compatible destination or in a different supported output format without repeating the original calculation or edits.
+Export external modification protection shall block replacement of an existing source file when external modifications made since the input was loaded are detected.
+Export failed-file edit retention shall preserve uncommitted edits and results for each failed destination file within the active tool station so that failed updates can be retried without recalculation.
+Export format compatibility preview shall warn about anticipated loss of unsupported feature attributes, metadata, geometry properties, styles, or folder structures before committing output files, except that destination-required coordinate range normalization shall be reported in Alerts without separate loss approval.
+Export format loss approval shall require explicit user acceptance of anticipated unsupported data before writing a lossy output file, except for coordinate range normalization required by the destination format, which shall be reported in Alerts.
+Export memory management shall write large outputs incrementally and release completed processing data from memory rather than requiring all output geometry to be held in RAM.
+Export new-file naming shall support editable autogenerated names with collision checks before writing files to storage.
+Export resource feasibility shall evaluate anticipated processing and temporary storage requirements relative to available RAM, destination storage, and application-private processing space rather than fixed output size or geographic extent limits.
+Export resource warnings shall inform the user of anticipated resource shortages or workloads that exceed available device resources before the affected export begins.
+Export safe overwrite approval shall require explicit user confirmation before an existing file is replaced.
+Export safe overwrite capability shall prohibit updating or replacing an existing file unless the destination storage provider supports guaranteed atomic replacement of that file.
+Export safe overwrite validation shall validate the completed replacement before committing it through a guaranteed atomic replacement operation that leaves the original file intact if replacement fails.
+Export unsupported metadata handling shall discard unsupported metadata only after explicit user approval of the loss and shall not generate supplemental metadata files to preserve discarded metadata.
+Feature geometry automatic dimensional reduction shall convert a polygon whose sole boundary has only two remaining distinct vertices into a line and a line with one remaining vertex into a point when vertex deletion leaves insufficient vertices for the original geometry type, with the automatic conversion indicated to the user and reversible through undo.
+Feature geometry automatic point promotion shall convert a point into a line when a second vertex is added through the geometry editor.
+Feature geometry coordinate dimensions shall preserve and support manual editing of Z values for altitude and M values for measures wherever supported by the input and output formats.
+Feature geometry creation shall support creating points, lines, and polygons through manual coordinate entry.
+Feature geometry duplicate-vertex repair shall optionally remove only exactly numerically identical consecutive vertices, excluding the required closing coordinate of a closed polygon ring, after displaying the duplicates, their locations, and the proposed removal and receiving user approval.
+Feature geometry editing shall permit manual numeric coordinate editing and vertex deletion without direct drag-to-reposition editing on the map.
+Feature geometry empty removal shall remove a geometry from the editing session when its final vertex is deleted, with the removal reversible through undo.
+Feature geometry generated vertex dimensions shall leave Z and M values blank on newly generated vertices rather than interpolate them from existing vertices, while retaining the original Z and M values of existing vertices.
+Feature geometry invalidity handling shall permit invalid geometries to be viewed, selected, edited, copied, and exported wherever the operation and destination format permit, and shall prevent only operations that require the unavailable geometric validity.
+Feature geometry multipart editing shall allow adding or removing individual geometry components within multipart features without splitting the parent feature into separate features.
+Feature geometry polygon hole editing shall allow creating and deleting complete interior polygon rings through the geometry editor.
+Feature geometry repair shall not automatically repair ambiguous geometry errors or change ring orientation or ring closure except for explicitly requested editing operations and synchronized editing of a polygon ring’s Start/End vertex.
+Feature geometry simplification shall not be provided as a standalone user tool for reducing vertex counts within a tolerance.
+Feature geometry type conversion shall permit explicit conversion between compatible geometry types while preserving user-defined attributes and styling compatible with the resulting geometry type.
+Feature geometry type conversion to lines shall preserve every polygon ring as a separate closed line component, using a multipart line feature when a polygon has interior rings.
+Feature geometry type conversion to polygons shall be available only when a line has at least three distinct vertices and its first and last coordinate values match exactly, and shall never convert a closed line automatically or close an unclosed line automatically.
+Feature geometry user-defined attribute preservation shall retain manually stored attributes unchanged after geometry modification, regardless of whether their names or values resemble geometric measurements, while only application-computed derived properties shall be recalculated automatically.
+Feature geometry validation shall automatically identify self-intersecting polygons, unclosed rings, nonnumeric or nonfinite coordinates, invalid holes, and other invalid geometries after edits and present nonblocking warnings for manual correction, without classifying finite out-of-range latitude or longitude values as invalid solely because of their range.
+Feature geometry vertex counting shall count the coincident opening and closing coordinate of a closed polygon ring as one distinct vertex.
+Feature geometry vertex deletion shall support deleting multiple selected vertices together and allow deletion even if the resulting geometry is invalid, subject to automatic dimensional reduction and removal of empty geometries.
+Feature geometry vertex insertion shall provide add-above and add-below controls for the highlighted vertex in the tabular editor and accept manual coordinate entry for newly inserted vertices.
+Feature geometry vertex list insertion shall accept newline-separated coordinate lists in supported coordinate notations and insert valid entries above or below the highlighted vertex in their original order.
+Feature geometry vertex list validation shall require clarification of ambiguous coordinate entries, skip invalid entries, and report rejected entries with reasons without rejecting the remaining valid coordinates.
+Feature geometry vertex numbering shall start at 1 within each separate ring or geometry component, independently of source file syntax, and shall update automatically following vertex insertion, deletion, or reordering.
+Feature geometry vertex proximity shall permit optional inspection flags for nearby nonidentical vertices without providing a user-configurable proximity tolerance or automatically merging or removing those vertices.
+Feature geometry vertex reordering shall allow moving existing vertices up or down in the tabular editor without reentering coordinates and shall automatically renumber and revalidate the affected geometry.
+Feature geometry vertex table closure editing shall update both the opening and closing coordinates when the Start/End vertex of an already closed polygon ring is edited, preserving exact closure.
+Feature geometry vertex table shall identify a closed polygon ring’s coincident opening and closing vertex as Start/End.
+Feature search attribute comparisons shall support numeric comparisons on existing numeric attribute values, such as elevation:>2000 and population:<5000.
+Feature search attribute editing shall be performed through the separate attribute editor after selected matching features have been transferred to the workbench.
+Feature search attribute presence shall support the has:attribute operator and its negated form, such as -has:name, for finding features without the specified attribute rather than introducing separate missing-attribute operators.
+Feature search cancellation shall stop scanning while retaining results already collected.
+Feature search case matching shall default to case-insensitive matching and provide case-sensitive matching as an option.
+Feature search completion display shall expand matching results visually and remove completed nonmatching and failed files from the main result display.
+Feature search compound conditions shall support combining feature type, name, attribute value, and geographic proximity within one query.
+Feature search coordinate distance shall be the minimum distance from the query coordinate to a feature's geometry, with zero distance for a polygon containing the coordinate or touching its boundary and appropriate treatment of polygon holes.
+Feature search coordinate matching shall include points within the search radius, lines passing within the search radius, and polygons containing the coordinate or intersecting the search radius.
+Feature search coordinate radius shall be configurable through both a dedicated radius field and a query operator such as within:5km.
+Feature search default coordinate radius shall be zero when no radius is provided, while still matching polygons containing the query coordinate.
+Feature search directory recursion shall optionally include subdirectories without creating a persistent search index.
+Feature search execution shall scan files only after explicit query submission.
+Feature search file errors shall be flagged during scanning and accessible through a compact error icon that reveals copyable error information after failed files leave the main result display.
+Feature search match classification shall distinguish containment, boundary intersection, and proximity matches where applicable.
+Feature search pattern matching shall support wildcards using * and ? and regular-expression matching.
+Feature search progress shall display files awaiting scanning, currently being searched, and already searched with or without results.
+Feature search query syntax shall use Danbooru-style implicit conjunction, - for exclusion, ~ for alternatives, and parentheses for nested expressions instead of textual AND, OR, and NOT operators.
+Feature search query validation shall display a live interpretation of the entered query and flag invalid operators or malformed nested expressions before execution without scanning files while the user types.
+Feature search rerun shall allow modifying and resubmitting a query while retaining the selected directory and other search settings.
+Feature search result actions shall allow viewing matching features, extracting them, and transferring selected results from multiple files to the workbench for further tools or combination into a new file.
+Feature search result identification shall display the source file and matching feature for each result.
+Feature search result sorting shall support distance, feature name, feature type, and source filename.
+Feature search tool shall locate features by coordinates, names, descriptions, feature types, and attribute values in individual files, multiple files, or a selected directory.
+Feature search unqualified terms shall match feature names, descriptions, and all attribute values by default.
+Feature splitting selection shall support selecting features visually on the map and through the searchable feature hierarchy or feature search tool.
+Feature splitting tool shall extract only user-selected constituent features from supported geodata files rather than automatically creating one output file for every feature.
+Feature style preservation shall retain original file-defined styling wherever supported by the destination format and warn when unsupported styling would be lost.
+Geodesic algorithm selection shall prefer direct WGS84 ellipsoidal algorithms wherever computationally practical and permit numerical optimization and controlled approximations only when their final results are validated against defined ellipsoidal accuracy tolerances.
+Geodesic ambiguity defaults shall prefer the northernmost shortest geodesic when multiple equally short paths exist and use the prime meridian as the default for a path between the North and South Poles.
+Geodesic ambiguity handling shall preserve original coordinate values and resolve mathematically ambiguous interpretations only when an operation requires a unique result, using documented deterministic defaults, nonblocking warnings when the ambiguity materially affects the result, and optional user overrides.
+Geodesic calculation model shall use the WGS84 ellipsoid surface for distance, bearing, area, polygon construction, and other geometric calculations independently of displayed map projection, altitude, and measure values.
+Geodesic edge interoperability shall preserve original vertices without automatic insertion of extra vertices or edge interpretation warnings solely because a destination or source format uses different edge interpolation conventions.
+Geodesic edge interpretation shall interpret every line segment and polygon edge as the shortest WGS84 ellipsoidal geodesic between its consecutive vertices regardless of source format edge interpolation conventions.
+Geodesic numerical representations shall permit finite-vertex representations of curved boundaries and iterative numerical solutions without substituting unverified spherical or planar geometry for final WGS84 ellipsoidal results.
+Geometric generator batch execution shall permit multiple independent requests within a tool session, including requests sharing input features.
+Geometric generator preview shall visually present calculated geometries before they are exported to a new file or appended to an existing compatible file.
+Geometric measurement coordinate inputs shall support arbitrary user-specified coordinates for distance and bearing calculations without creating or modifying features.
+Geometric measurement tool shall calculate geodesic distances, polygon areas, perimeters, and bearings without using terrestrial reference or terrain data.
+Geometric tool units shall support metric and imperial units across applicable calculations and remember the user's last unit preference.
+Geometry collection input selection shall expose mixed-geometry collections as expandable individual components so compatible components can be selected without altering the source collection.
+Home screen initial view shall present the tool list and home-screen panes rather than open directly into a dedicated map interface.
+Home screen layout shall present a self-contained scrollable workbench pane and a pannable and zoomable map pane above the grouped tool list on a normally scrollable page.
+Home screen pane collapse shall allow the workbench and map panes to collapse independently to their headers.
+Home screen pane expansion shall allow either the workbench pane or the map pane to expand to fill the screen and return to its ordinary home-screen state.
+Home screen pane height shall be fixed when the workbench and map panes are displayed in their ordinary home-screen state.
+Home screen pane preference persistence shall remember whether panes are collapsed to their headers but shall not restore a full-screen expanded pane on a subsequent application launch.
+Home screen pane state restoration shall preserve exact scroll position, map center, zoom, orientation, selection, and highlighted feature when expanding or collapsing a pane.
+Home screen tool accessibility shall make every tool available directly from a grouped, vertically scrollable home-screen tool list without requiring navigation through nested category menus.
+Inspection tool interaction model shall use an interactive inspection session rather than a batch of independent calculation requests for viewing, searching, measuring, and inspecting NetCDF data.
+Long-running operation background execution shall allow lengthy operations to continue within their active tool station while the application is minimized or the screen is locked, subject to Android execution constraints, with progress shown in an Android notification.
+Long-running operation battery management shall pause lengthy calculations and exports at critically low battery levels while retaining progress for resumption when sufficient power becomes available.
+Long-running operation cancellation shall allow computationally intensive operations to be stopped by the user while retaining completed batch results and eligible export checkpoints.
+Long-running operation chunk adjustment notifications shall notify the user when processing chunk sizes are automatically adjusted in response to available memory.
+Long-running operation manual pausing shall support manually pausing and resuming lengthy calculations and exports without losing completed progress within the active tool station or an eligible saved export checkpoint.
+Long-running operation progress shall show processing progress for computationally intensive operations.
+Long-running operation resource management shall bound memory usage according to available device resources, adjust processing chunk sizes and worker allocation automatically, and release no-longer-needed data during processing.
+Long-running operation thermal management shall automatically throttle or temporarily pause intensive computations in response to device thermal constraints and notify the user when those measures occur.
+Long-running operation wake management shall keep the active computational process awake using Android-supported mechanisms so device sleep does not unnecessarily interrupt computation while allowing background operation when the display is locked.
+Long-running operation worker pool shall use automatically managed parallel computational workers within the single active tool station and dynamically adjust worker allocation and task scheduling according to available CPU, memory, and thermal resources without manual worker-count configuration.
+Long-running operation worker safety shall coordinate task pausing, cancellation, and checkpointing and prevent simultaneous modifications to the same destination file.
+Map AEQD center shall continuously follow the center of the rendered map viewport during panning, including when the application occupies only part of the device screen.
+Map AEQD edge interaction shall allow map interaction at the outer edge of the dynamically centered ellipsoidal azimuthal equidistant projection and resolve mathematical ambiguities using documented deterministic defaults with optional user overrides where applicable.
+Map AEQD maximum zoom-out shall display the full Earth, including the outer region approaching the antipode.
+Map antimeridian handling shall render features crossing ±180 degrees longitude continuously without spurious globe-spanning segments.
+Map automatic feature labels shall be disabled, with feature names revealed only when the corresponding geometry is highlighted.
+Map background theme shall support light and dark backgrounds and follow the Android system theme by default.
+Map base surface shall be blank except for user-loaded geometries and optional coordinate reference overlays, without bundled or online geographic imagery, basemaps, or terrain.
+Map collapsed feature information shall display only a limited amount of information when a feature is highlighted.
+Map collapsed projection shall use the last selected application-wide projection.
+Map coordinate sampling shall allow long-pressing a location to inspect its geographic coordinates and other data available in the active inspection context.
+Map coordinate sampling shall not depend on the presence of a feature at the sampled location.
+Map default drawing order shall follow the order in which files are imported and the order of geometries within each file without prioritizing particular geometry types.
+Map default feature styling shall display features lacking stored styling with a neutral theme-aware appearance without assigning that appearance to their underlying style properties.
+Map default projection shall be the orthographic WGS84 globe on first launch and the last selected projection on subsequent launches.
+Map drawing order persistence shall keep manually adjusted layer drawing order temporary for the current application session and reset it when the application closes.
+Map expanded feature information shall provide additional information and contextual select-or-deselect controls positioned relative to the tap that highlighted the feature.
+Map far-side drawing order shall render far-side geometries behind near-side geometries regardless of configured layer drawing order when globe transparency reveals far-side geometries.
+Map far-side interaction shall display far-side geometries revealed by globe transparency without allowing them to be directly highlighted, inspected, or selected by tapping the map.
+Map feature hit testing shall include polygon interiors as well as feature boundaries, lines, and points.
+Map geodesic edge rendering shall accurately render WGS84 geodesic curvature using computationally efficient curve evaluation or adaptive subdivision without inserting vertices into the underlying feature geometry.
+Map globe opacity preference shall default to 100 percent on first launch and remember the user's last setting.
+Map globe opacity shall be adjustable through a transparency slider that gradually reveals far-side geometries behind near-side geometries as the globe surface becomes transparent.
+Map globe rendering shall use orthographic rather than perspective rendering of the WGS84 ellipsoid.
+Map graticule display shall offer optional latitude and longitude gridlines and coordinate labels, disabled by default.
+Map highlight clearing shall allow tapping empty map space or the blank ceramic-colored pill displayed at the top of the map while highlighting is active.
+Map highlight selection separation shall keep inspection highlighting independent from feature selection, so highlighting or clearing a highlight does not itself change tool input or export selection.
+Map north indicator shall dynamically indicate geographic north and reset the orientation to north-up when tapped without altering the map center or zoom.
+Map orientation rotation shall support deliberate two-finger rotation gestures without requiring panning.
+Map overlapping feature highlighting shall cycle through visible and interactable overlapping geometries from topmost to bottommost in drawing order on repeated taps at the same location and highlight one feature at a time with a compact overlap-position indicator.
+Map panning orientation shall be north-agnostic and continuous in both supported projections, including across the poles, without automatically reorienting the view to north-up.
+Map projection options shall consist exclusively of an orthographically rendered WGS84 ellipsoidal globe and a dynamically centered azimuthal equidistant (AEQD) projection.
+Map projection preference shall be shared by the workbench, expanded map, viewer, and tool previews throughout the application.
+Map projection switching shall be available directly in the expanded map and preserve the geographic center and approximate ground-scale zoom when switching projections.
+Map rendering detail shall dynamically adjust display-only geometry detail according to available computational resources without altering actual coordinates, geometric calculations, or exported geometries.
+Map rendering performance shall prioritize a sustained 30 frames per second target and continuous correctly projected WGS84 rendering during panning, zooming, and rotation in both AEQD and orthographic modes, reducing detail only as needed and restoring it when resources permit.
+Map scale indicator shall be optional and disabled by default.
+Map vertex inspection shall allow tapping individual displayed vertices to inspect their coordinates and sequential vertex number within their ring or geometry component when vertex visualization is enabled.
+Map vertex visualization shall provide distinct markers for exterior polygon vertices, interior-hole vertices, and line endpoints when the predefined vertex visualization override is enabled.
+Map viewer layer drawing order shall be independently adjustable.
+Map viewer layer styling shall use source-file-defined colors and styles where available and provide predefined independently combinable visualization override toggles rather than freeform temporary color and opacity editing controls, without changing stored feature styling.
+Map viewer layer visibility shall support independently showing and hiding multiple simultaneously loaded geodata layers.
+Map visualization override combination shall allow independent simultaneous activation of compatible predefined visualization toggles, including vertex display, hidden polygon fills, and increased line contrast.
+Map visualization override distinction shall clearly differentiate temporary display overrides from actual stored geometry style values wherever map styling or feature style properties are presented.
+Map visualization override persistence shall retain active overrides when map panes expand or collapse and reset overrides when the originating tool station or application closes.
+Map visualization override reset shall provide a control that disables all temporary visualization overrides without modifying other map settings or stored feature styling.
+Map visualization override toggles shall be quickly accessible and shall immediately restore the corresponding actual feature styling when disabled, subject to any other active overrides.
+Map workbench collapsed-header behavior shall not automatically expand the map when a feature is tapped in the workbench.
+Map workbench feature framing shall zoom to an individual feature when its entry is tapped in the workbench hierarchy.
+Map workbench file framing shall zoom to the contents of a file when its file entry is tapped in the workbench hierarchy.
+Map workbench group framing shall zoom to the constituent geometries of a folder or group when its entry is tapped in the workbench hierarchy.
+Map workbench header framing shall zoom to the contents of the entire workbench when the workbench header is tapped, rather than require a separate persistent zoom-to-fit button.
+Map workbench highlight synchronization shall highlight the corresponding feature entry and scroll it into view in the workbench hierarchy when a map geometry is highlighted.
+Map workbench initial framing shall automatically fit newly loaded features.
+Map workbench selection rendering shall draw selected features normally and unselected loaded features in muted gray without introducing a separate selection mode.
+Map workbench selection synchronization shall keep contextual map selection controls and workbench feature selections synchronized.
+NetCDF inspector contour band classification shall report the lower contour value for positive elevation bands and the shallower contour value for negative bathymetric bands, using zero as the base of bands adjacent to sea level.
+NetCDF inspector contour detail shall automatically vary with zoom level, screen dimensions, and available memory allocation to avoid unsafe rendering workloads.
+NetCDF inspector contour export attributes shall assign each exported contour line its numeric elevation or bathymetry value as a feature attribute.
+NetCDF inspector contour export extent shall support the complete dataset, a bounding box, a radius around a specified coordinate, or an arbitrary polygon, including an existing selected polygon feature, without imposing an arbitrary area cap.
+NetCDF inspector contour export intervals shall allow the user to specify exact contour intervals independently of the automatically selected interactive contour intervals.
+NetCDF inspector contour export resolution shall allow user selection of processing resolution independently of interactive display detail up to the native dataset resolution, without artificial upsampling beyond the native resolution.
+NetCDF inspector contour export shall support exporting generated contour lines or contour-band polygons as supported vector geodata files.
+NetCDF inspector contour intervals shall be selected automatically for interactive visualization and shall adjust with zoom without a manual interval locking control.
+NetCDF inspector data isolation shall treat imported raster datasets as inputs to the NetCDF inspection tool only, rather than providing general terrain or basemap data to other tools.
+NetCDF inspector large contour export shall use incremental writes, bounded memory usage, and resumable checkpoints to process large requested extents safely.
+NetCDF inspector metadata display shall show file metadata, dimensions, variables, geographic coverage, and spatial resolution where available.
+NetCDF inspector missing data handling shall leave missing or undefined grid regions blank and shall not interpolate across missing regions during sampling, visualization, or contour export.
+NetCDF inspector shall support local geospatial NetCDF (.nc) datasets containing regular latitude–longitude grids, including ETOPO-style elevation and bathymetry grids exceeding 1 GB, but shall exclude irregular or curvilinear grids and general multidimensional scientific datasets.
+NetCDF inspector source access shall use bounded partial reads and zoom-dependent sampling rather than load complete large raster grids into RAM.
+NetCDF inspector source-file modification shall be read-only, without editing the original grid values.
+NetCDF inspector value sampling shall report the base value of the displayed elevation or bathymetry contour band toward sea level at the requested geographic location rather than the raw or interpolated grid value.
+NetCDF inspector visualization shall derive vector contour lines from the source raster grid instead of using a raster image as the primary map representation.
+Path segmentation attribute preservation shall retain original feature attributes on generated segments wherever supported by the output format.
+Path segmentation batch processing shall segment each selected path independently and support shared settings or separately configured independent requests within a batch.
+Path segmentation distance units shall support metric and imperial inputs, including kilometer and mile segment lengths.
+Path segmentation fixed-length remainder shall retain a shorter final segment when the path length is not an exact multiple of the requested segment length.
+Path segmentation starting endpoint shall be user-selectable to control which end of the path receives the shorter remainder segment.
+Path segmentation tool shall divide selected line or path features by a specified fixed geodesic distance or into a specified number of equal-length portions.
+Path segmentation vertex preservation shall retain all original intermediate vertices and insert new vertices only where segment boundaries occur.
+Polygon interior definition shall use the directed boundary convention in which the interior lies to the left when traversing the polygon boundaries.
+Polygon interior inversion shall provide an explicit control for exchanging a polygon’s interior and exterior by reversing its directed boundaries, with necessary component organization to represent the complementary region.
+Polygon interior size shall support polygon interiors covering more than half of the WGS84 ellipsoid surface and distinguish complementary enclosed regions using directed boundary orientation.
+Polygon ring closure equality shall require exact numerical equality of the original first and last coordinate values, including Z and M values and their presence where applicable.
+Preview automatic framing shall initially fit all generated geometries in the active preview.
+Preview excluded results shall be hidden entirely from rendering while they are excluded from export.
+Preview export inclusion shall use independent controls to include or exclude individual generated features and entire calculation requests from export.
+Preview geometry inspection shall allow tapping a visible geometry to highlight it and inspect its properties independently of visibility and export inclusion controls.
+Preview individual framing shall allow the user to zoom to an individual generated result.
+Preview result editing scope shall permit simple result renaming but leave advanced attribute modifications to the dedicated attribute editor.
+Preview temporary rendering styles shall distinguish muted source geometries from high-contrast generated geometries without changing the exported feature styles.
+Preview visibility controls shall allow showing or hiding individual geometries and calculation requests independently of export inclusion, with show-all and hide-all actions.
+Shapefile export mixed geometries shall automatically separate incompatible geometry types into distinct compatible Shapefile datasets packaged together within one ZIP archive.
+Smallest enclosing circle generator shall calculate the smallest geodesic circle enclosing any supported combination of selected points, lines, and polygons.
+Smallest enclosing circle grouping shall support one enclosing circle per selected feature or one enclosing circle around an explicitly selected group of features.
+Smallest enclosing circle output shall be previewable and exportable as a polygon feature to a new file or an existing compatible file.
+Spatial filtering batch processing shall support applying a shared boundary to multiple selected features and configuring independent filtering requests within a batch.
+Spatial filtering boundary input shall accept manually entered coordinates and parameters or a boundary derived from selected existing geodata features.
+Spatial filtering exterior mode shall not support retaining features outside the specified filtering boundary.
+Spatial filtering match modes shall allow retaining only features entirely contained within the specified region or any features intersecting the interior or boundary of that region.
+Spatial filtering tool shall retain complete features of all supported types or a selected feature type within a specified bounding box, radius around a point, or polygon boundary without altering their geometry.
+Tool export requirement shall prohibit transferring unexported modifications or generated features between tools through the workbench, requiring file export before they can be reused by another tool.
+Tool input compatibility display shall leave incompatible loaded items visible but disabled, with a brief explanation of their incompatibility.
+Tool input compatibility filtering shall allow compatible components of mixed-geometry collections to be selected even when other components are incompatible.
+Tool input role assignment shall require explicit distinction between inputs with different roles or required cardinalities when automatic selection cannot assign them unambiguously.
+Tool input selection controls shall allow selecting all, deselecting all, and inverting the compatible input selection.
+Tool input selection defaults shall use a preexisting workbench selection when present and otherwise select all compatible workbench items automatically.
+Tool input selection shall use the shared workbench as the common source of loaded files and selected features for every tool.
+Tool preferences shall remember applicable last-used settings such as output format, segment length, projection, and polygon vertex count.
+Tool session cleanup shall discard unexported changes, calculated results, and tool-specific editing history when the originating tool station closes, except for data required to resume an unfinished saved export checkpoint.
+Tool station exclusivity shall permit only one active tool station application-wide and require the active station to close before another tool station opens, while allowing parallel computational workers within that station.
+Tool station export scope shall restrict export configuration, execution, and retry to the originating tool station, including a station reopened specifically to resume a saved export checkpoint.
+Tool workflow shall generally follow input selection, operation configuration or editing, preview, explicit export within the active tool station, and return to the workbench on station closure.
+Voronoi cell attribute inheritance shall retain user-defined attributes of the originating point feature on each generated Voronoi cell, excluding application-computed source-specific derived properties.
+Voronoi cell coincident attribute conflicts shall retain conflicting attribute values as arrays when multiple input point features with exactly matching original horizontal coordinate values contribute to one generated Voronoi cell.
+Voronoi coincident input handling shall treat input points with exactly matching original horizontal coordinate values as a single computational point without modifying the underlying point features or treating merely geographically equivalent coordinate representations as exact duplicates.
+Voronoi equivalent input handling shall preserve separate computational input identities for numerically different horizontal coordinate pairs that normalize to the same location, permitting separate cells with identical geometry rather than merging those inputs.
+Voronoi field boundary default shall use the smallest enclosing circle of the input coordinates.
+Voronoi field boundary radius shall support the automatically calculated smallest enclosing circle radius, an adjustable multiplier of that radius, or a custom radius that does not exclude any input point.
+Voronoi field boundary shall be a circular clipping region enclosing every input point and truncating the otherwise unbounded Voronoi cells.
+Voronoi field grouping shall support multiple independent requests for separate coordinate collections within the same batch.
+Voronoi field output shall be previewable and exportable as polygon features to a new file or an existing compatible file.
+Voronoi generator shall construct a geodesic Voronoi field from a coordinate collection that may combine existing point features, manually entered coordinates, and recognized coordinates from TXT, CSV, TSV, or pasted text.
+Workbench contents shall comprise references to whole loaded files and individually loaded constituent features rather than unexported modifications or generated geometries.
+Workbench duplicate reference handling shall prevent the same underlying feature from being selected more than once when both that feature and its parent file are loaded.
+Workbench feature loading shall use the feature search tool to add specific matching features independently of loading their entire source files.
+Workbench file loading shall use Android's native file picker to add entire supported files.
+Workbench hierarchy shall present files as expandable trees of folders, groups, constituent features, and expandable mixed-geometry components where applicable.
+Workbench item removal shall remove file or feature references through an explicit removal control such as × without deleting the underlying stored data.
+Workbench lifetime shall be limited to the current application session, with loaded files and selected feature references discarded when the application closes.
+Workbench map preview shall provide a collapsible and expandable interactive map synchronized with the loaded feature hierarchy and current selection.
+Workbench operation history shall not maintain a cross-tool undo/redo ledger, selective operation reversal, or dependency tracking.
+Workbench selection controls shall allow selection and deselection of loaded files and constituent features independently of whether they are visible in the collapsed map pane.
+Workbench update timing shall add successfully exported new files, refresh successfully updated existing files, and invalidate stale feature references when the originating tool station closes.
+Workbench whole-file selection shall include all constituent features while permitting individual features to be deselected.
