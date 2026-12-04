@@ -42,4 +42,4 @@ This plan assumes a new application, not an update. Confirm that no existing app
 - Numerical error tolerances for each optimized ellipsoidal operation; some global cases may need explicit interpretation.
 - Actual Android API/SDK and availability of a compatible native Rust/NDK toolchain, offline CRS resources and large-file NetCDF libraries.
 - Which real storage providers, if any, support provably atomic replacement via the app's available APIs.
-- App identity and signing association (no new ID/key chosen by this planning pack).
+- Stable application ID and versioning conventions; verify the signing association recorded in `SIGNING.md`, including the owner-supplied certificate fingerprint.
