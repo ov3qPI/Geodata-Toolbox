@@ -41,7 +41,7 @@ Define the stable application ID, versionCode and versionName conventions before
 
 ## Setup status
 
-The repository began with no application source, runnable CI workflow, signing key, or APK. The signing configuration is recorded in `SIGNING.md`; the actual fingerprint and credential provisioning require verification. Repository protection, local acceptance checks, build runners and versioning are not yet verified. The initial Codex task must plan these pieces, identify missing prerequisites and implement them incrementally without claiming publication or installation occurred.
+The repository began with no application source, runnable CI workflow, signing key, or APK. The signing configuration is recorded in `SIGNING.md`; the owner-supplied fingerprint is pinned; credential provisioning and matching signer identity require verification. Repository protection, local acceptance checks, build runners and versioning are not yet verified. The initial Codex task must plan these pieces, identify missing prerequisites and implement them incrementally without claiming publication or installation occurred.
 
 References for implementation:
 - https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets
