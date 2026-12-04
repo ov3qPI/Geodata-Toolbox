@@ -8,6 +8,7 @@ Native offline Android geodata toolbox (CC0). This initial repository seed is a 
 - `SPECIFICATION.txt` — application requirements, unchanged from the supplied specification.
 - `CODING_STANDARDS.txt` — coding and Termux build contract, unchanged from the supplied standards.
 - `DEVELOPMENT_WORKFLOW.md` — project-specific development branch, local acceptance, signing and automated release policy.
+- `SIGNING.md` — permanent passwordless signing configuration and public certificate identity.
 - `DEVELOPMENT_PLAN.md` — provisional milestones and feasibility questions.
 - `REQUIREMENTS.tsv` — requirements indexed by original line number, with implementation and verification evidence.
 - `FIRST_TASK.txt` — initial Codex task.
